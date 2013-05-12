@@ -47,3 +47,43 @@ emacs (or vim or nano) iourl.js (same info you put into config.js)
 cd /usr/src/sync
 nohup node server.js &
 ```
+
+### Ubuntu
+
+- Install dependencies:
+```sh
+sudo apt-get install build-essential git libmysqlclient-dev mysql-server
+```
+- Install node
+```sh
+git pull -b v0.10 https://github.com/joyent/node
+cd node
+./configure
+make
+sudo make install
+```
+- Install CyTube
+```sh
+git clone https://github.com/calzoneman/sync
+cd sync
+npm install
+```
+- Set up MySQL
+`mysql -u root -p`
+```sql
+create database cytube;
+grant usage on *.* to user@localhost identified by 'some_pass';
+grant all privileges on cytube.* to user@localhost ;
+```
+(Choose a user/password to suit your needs)
+- configure sync
+```sh
+cd /usr/src/sync
+nano config.js (db name is cytube, user you chose, password you chose, choose a port)
+cd /usr/src/sync/www/assets/js
+nano iourl.js (same info you put into config.js)
+```
+- start Sync
+```sh
+nohup node server.js &
+```
