@@ -56,7 +56,7 @@ sudo apt-get install build-essential git libmysqlclient-dev mysql-server
 ```
 - Install node
 ```sh
-git pull -b v0.10 https://github.com/joyent/node
+git clone -b v0.10 https://github.com/joyent/node
 cd node
 ./configure
 make
