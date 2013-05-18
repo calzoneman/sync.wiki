@@ -10,7 +10,7 @@ CyTube setup
 ```sh
 yum install openssl-devel gcc-c++
 cd /usr/local/src
-git pull -b v0.10 https://github.com/joyent/node
+git clone -b v0.10 https://github.com/joyent/node
 cd /usr/src/node
 ./configure
 make
