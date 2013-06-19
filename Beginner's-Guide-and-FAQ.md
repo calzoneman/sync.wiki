@@ -72,3 +72,19 @@ Hover over a name in the userlist to see an popup with that user's profile photo
 
 ### Additional features
 When typing the name of someone in the channel, press tab to attempt to autocomplete the name.  Messages which contain your name will appear highlighted.
+
+# User Options
+* Theme - Switch between different color schemes
+* User CSS - apply a custom stylesheet to the page
+* Layout - Switch between different content layouts
+* Synch - Whether or not to synchronize the video
+* Synch Accuracy - Maximum difference (in seconds) between server video time and client video time
+* Hide Video - Hides the video frame
+* Show timestamps - Shows a timestamp of the form [HH:MM:SS] before each chat message
+* Chat Notice - Flashes "\*Chat\*" to the page title on every message rather than only when your name is said
+* Send Button - Adds a button below chat to click to send a message (for mobile keyboards where enter on the chatbox doesn't work)
+* Alternate Socket - Uses an experimental fallback communication layer instead of socket.io.  If the site works with socket.io (default), don't enable this
+
+Moderator Only:
+* Modflair - Send all messages with the `/m` prefix for name color (see the `/m` command reference)
+* Join messages - Send a message whenever a user logs in
