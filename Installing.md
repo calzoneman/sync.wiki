@@ -1,3 +1,34 @@
+### Debian 7
+Commands following a `#` prompt indicate that they must be performed by root.  Commands following a `$` prompt may be performed by any user.
+
+```sh
+# apt-get update && apt-get upgrade
+# apt-get install build-essential git libmysqlclient-dev python
+# apt-get install mysql-server
+```
+
+Now that dependencies are installed, we install node
+```sh
+$ mkdir src
+$ cd src
+$ wget http://nodejs.org/dist/v0.10.12/node-v0.10.12.tar.gz
+$ tar xf node-v0.10.12.tar.gz
+$ cd node-v0.10.12
+$ ./configure
+$ make
+# make install
+$ cd ..
+```
+
+Install CyTube:
+```sh
+$ git clone https://github.com/calzoneman/sync cytube
+$ cd cytube
+$ npm install
+```
+
+The software is now installed, see the below examples (I plan to add configuration documentation later) for configuration of MySQL and CyTube.
+
 ### CentOS
 Contributed by https://github.com/coconono
 > here are my compiled notes on setting up CyTube on a fresh CentOS install. 
