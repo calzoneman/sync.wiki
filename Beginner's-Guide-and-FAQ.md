@@ -88,3 +88,26 @@ When typing the name of someone in the channel, press tab to attempt to autocomp
 Moderator Only:
 * Modflair - Send all messages with the `/m` prefix for name color (see the `/m` command reference)
 * Join messages - Send a message whenever a user logs in
+
+# Channel Settings
+* Channel Options - General settings for the channel.  Some can be modified by moderators while others are limited to channel admins
+* Permissions - Control which ranks are allowed to do what.  The section titled "Open playlist permissions" specifies permissions used when the playlist is unlocked.  Each permission specifies a minimum rank, e.g. if you choose Registered then Moderators and Admins will have permission too
+* MOTD Editor - Edit the MOTD displayed at the top of the page.  The MOTD is formatted with HTML, but for convenience newlines are automatically converted to `<br>` tags
+* Chat Filters - Control the filters applied to chat messages.  Each filter consists of a name, regular expression, flags, and a replacement.  The "g" flag specifies to replace every time the expression appears rather than just the first time.  The "i" flag specifies to ignore capitalization.  To apply both, use "ig".  The name of the filter must be unique.  "Filter Links" specifies whether the filter will modify links in the user's message (some filters may break URLs).  Filters are evaluated in the order they appear.  Click and drag rows to rearrange the order.  Click a regular expression, flag, or replacement to edit the value
+* CSS Editor - Edit CSS to be applied to the page for all visitors.  Maximum of 20KB, use the External CSS option to link to a larger file if you need more space
+* JS Editor - Edit Javascript to be applied to the page for all visitors.  Maximum of 20KB, use the External JS option to link to a larger file if you need more space
+* Ban List - Lists all bans active in the channel.  Click the remove icon to unban a user.  For security reasons, IP addresses are obscured
+* Channel Ranks - Lists all registered members who have visited the channel.  Click the rank of any user to promote/demote them.
+* Recent Connections - Lists recent logins to the channel.
+
+# Supported Media Providers
+* YouTube - `http://youtube.com/watch?v=(videoid)` or `http://youtube.com/playlist?list=(playlistid)`
+* Vimeo - `http://vimeo.com/(videoid)`
+* Soundcloud - `http://soundcloud.com/(songname)`
+* Dailymotion - `http://dailymotion.com/video/(videoid)`
+* TwitchTV - `http://twitch.tv/(stream)`
+* JustinTV - `http://justin.tv/(stream)`
+* Livestream - `http://livestream.com/(stream)`
+* UStream - `http://ustream.tv/(channel)`
+* RTMP Livestreams - `rtmp://(stream server)`
+* JWPlayer - `jw:(stream url)` - Suppors many stream formats, including audio streams
