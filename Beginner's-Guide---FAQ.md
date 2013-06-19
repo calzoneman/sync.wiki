@@ -36,3 +36,39 @@ There are additional playlist controls in the "Show Playlist Controls" box.
 * Shuffle Playlist - Randomizes the order of items in the playlist
 
 The rank required to carry out various playlist controls can be adjusted using the channel permissions editor (explained below)
+
+# Chat
+
+### Regular Commands
+* `/me message` - Shows an action-style message (_username message_)
+* `/sp message` - Hides a message in a hover-to-show spoiler box
+* `/afk` - Toggles your AFK (away from keyboard) status.  AFK users are marked with a clock icon and an italicized name
+
+### Moderator Commands
+* `/m message` - Sends a message with your username colored to match your rank
+* `/say message` - Sends a message in large red text
+* `/kick name` - Kicks (name) from the channel
+* `/ban name` - Bans (name) from entering the channel
+* `/ipban name` - Bans (name) and (name)'s IP address from the channel
+* `/clear` - Clears the channel chat buffer
+* `/d message` - Issues a drink call and increments the channel drink counter
+* `/d# message` - Where # is a number, issues a drink call and adds # to the drink counter (# can be negative to subtract drinks)
+
+### The userlist
+Names of logged-in users appear in the userlist to the left of the message area.  Names appear in alphabetical order and are colored to reflect rank.  The ranks are as follows:
+* Website Administrator - Red
+* Channel Administrator - Blue (Orange on dark theme)
+* Channel Moderator - Green
+* Regular User - Black (grey on dark theme)
+* Guest - Grey
+
+Hover over a name in the userlist to see an popup with that user's profile photo and text.  Right click a name to get a menu for user actions:
+* Ignore - Does not display chat messages from this user
+* Kick - Kicks the user from the channel
+* Give Leader - Makes the user the current leader of the room.  The leader can control the video playback and also has some moderation powers.  I recommend not giving out leader unless you need to seek/pause the video or you want to give someone temporary mod-like powers (having a leader is not necessary for room operation)
+* Take Leader - Returns leadership to the server.  The server has an internal timer for synchronizing the video.
+* Name Ban - Bans the user by name
+* IP Ban - Bans the user by IP address (and name)
+
+### Additional features
+When typing the name of someone in the channel, press tab to attempt to autocomplete the name.  Messages which contain your name will appear highlighted.
