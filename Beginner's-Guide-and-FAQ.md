@@ -1,4 +1,3 @@
-## NOTE: Work in progress
 # Basic Channel Operations
 ### Registering a new channel
 1. Make sure you have registered your user account on the "Account" page
@@ -40,7 +39,7 @@ The rank required to carry out various playlist controls can be adjusted using t
 # Chat
 
 ### Regular Commands
-* `/me message` - Shows an action-style message (_username message_)
+* `/me message` - Shows an action-style message ( _username does something_ )
 * `/sp message` - Hides a message in a hover-to-show spoiler box
 * `/afk` - Toggles your AFK (away from keyboard) status.  AFK users are marked with a clock icon and an italicized name
 
