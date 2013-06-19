@@ -1,11 +1,11 @@
 ### Debian 7
 Commands following a `#` prompt indicate that they must be performed by root.  Commands following a `$` prompt may be performed by any user.
 
-`
+```
 # apt-get update && apt-get upgrade
 # apt-get install build-essential git libmysqlclient-dev python
 # apt-get install mysql-server
-`
+```
 
 Now that dependencies are installed, we install node
 ```
