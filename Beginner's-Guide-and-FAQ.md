@@ -46,6 +46,8 @@ The rank required to carry out various playlist controls can be adjusted using t
 ### Moderator Commands
 * `/m message` - Sends a message with your username colored to match your rank
 * `/say message` - Sends a message in large red text
+* `/mute name` - Mutes (name) in the channel.  While muted, users cannot chat or use commands, and a mute icon appears next to their name in the userlist
+* `/unmute name` - Unmutes (name) in the channel
 * `/kick name` - Kicks (name) from the channel
 * `/ban name` - Bans (name) from entering the channel
 * `/ipban name` - Bans (name) and (name)'s IP address from the channel
@@ -76,6 +78,8 @@ When typing the name of someone in the channel, press tab to attempt to autocomp
 * Theme - Switch between different color schemes
 * User CSS - apply a custom stylesheet to the page
 * Layout - Switch between different content layouts
+* Playlist Buttons - Toggle whether playlist buttons are displayed or hidden by default (you can right click the playlist to show/hide them for individual elements)
+* Playlist Buttons (old) - Per request, show playlist buttons in v1 style
 * Synch - Whether or not to synchronize the video
 * Synch Accuracy - Maximum difference (in seconds) between server video time and client video time
 * Hide Video - Hides the video frame
