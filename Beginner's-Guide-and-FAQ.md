@@ -113,4 +113,4 @@ Moderator Only:
 * Livestream - `http://livestream.com/(stream)`
 * UStream - `http://ustream.tv/(channel)`
 * RTMP Livestreams - `rtmp://(stream server)`
-* JWPlayer - `jw:(stream url)` - Suppors many stream formats, including audio streams
+* JWPlayer - `jw:(stream url)` - Supports many stream formats, including audio streams
