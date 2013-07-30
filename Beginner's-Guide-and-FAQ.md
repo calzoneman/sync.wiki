@@ -1,3 +1,12 @@
+# Frequently Asked Questions
+- Q: The channel loads, but the video displays an error message
+    - A: Some extensions, such as HTTPS Everywhere cause problems with the embedded player.  Disable any browser extensions and try again
+- Q: The page loads, but doesn't connect
+    - A: There is a problem connecting your browser with the server.  Some ISPs, firewalls, or antivirus software may block or filter the ports that CyTube uses to communicate.  Try enabling 'Alternative socket connection' in the Options menu.  If that doesn't work, visit the support channel (linked below)
+- Q: Will you support <x> media provider?
+    - A: Probably not.  Many media providers (including blip.tv and mixcloud) do not provide an API for their embedded player, and therefore it is not possible to synchronize.  Livestream sites may be supported through custom embeds in the future.
+
+
 # Support
 If you have problems or questions join [the support IRC.](http://webchat.6irc.net/?channels=chat,synchtube)
 # Basic Channel Operations
