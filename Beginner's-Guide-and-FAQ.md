@@ -9,7 +9,7 @@ There is a problem connecting your browser with the server.  Some ISPs, firewall
 Probably not.  Many media providers (including blip.tv and mixcloud) do not provide an API for their embedded player, and therefore it is not possible to synchronize.  Livestream sites may be supported through custom embeds in the future.
 
 ### Q: Will you add emoticons to chat?
-A: I do not plan to add a separate emoticon feature at this time.  It is possible to use chat filters to convert certain text to images.  For the regex, put the name of the emoticon, for example `:smile:`.  For the flags, leave it as the default (`g`).  For the replacement, `<img src="url_to_image">`.
+I do not plan to add a separate emoticon feature at this time.  It is possible to use chat filters to convert certain text to images.  For the regex, put the name of the emoticon, for example `:smile:`.  For the flags, leave it as the default (`g`).  For the replacement, `<img src="url_to_image">`.
 
 
 # Support
