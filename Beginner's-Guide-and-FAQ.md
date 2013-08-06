@@ -11,6 +11,9 @@ Probably not.  Many media providers (including blip.tv and mixcloud) do not prov
 ### Q: Will you add emoticons to chat?
 I do not plan to add a separate emoticon feature at this time.  It is possible to use chat filters to convert certain text to images.  For the regex, put the name of the emoticon, for example `:smile:`.  For the flags, leave it as the default (`g`).  For the replacement, `<img src="url_to_image">`.
 
+### Q: How do I seek/pause the video?
+By default, CyTube controls synchronization on the serverside.  In order to seek or pause the video, you must give yourself control of the video.  Right click your name on the userlist, and select 'Give Leader' to assign control of the playback to your client.
+
 
 # Support
 If you have problems or questions join [the support IRC.](http://webchat.6irc.net/?channels=chat,synchtube)
@@ -116,7 +119,7 @@ Moderator Only:
 * CSS Editor - Edit CSS to be applied to the page for all visitors.  Maximum of 20KB, use the External CSS option to link to a larger file if you need more space
 * JS Editor - Edit Javascript to be applied to the page for all visitors.  Maximum of 20KB, use the External JS option to link to a larger file if you need more space
 * Ban List - Lists all bans active in the channel.  Click the remove icon to unban a user.  For security reasons, IP addresses are obscured
-* Channel Ranks - Lists all registered members who have visited the channel.  Click the rank of any user to promote/demote them.
+* Channel Ranks - Lists all registered members who have visited the channel.  Click the rank of any user to promote/demote them.  Rank 2 is moderator, ranks 3-9 are channel admins, rank 10 is channel owner.  You cannot promote anyone to your rank or higher.
 * Recent Connections - Lists recent logins to the channel.
 
 # Supported Media Providers
