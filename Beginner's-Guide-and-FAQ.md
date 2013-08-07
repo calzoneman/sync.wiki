@@ -134,4 +134,4 @@ Moderator Only:
 * RTMP Livestreams - `rtmp://(stream server)`
 * JWPlayer - `jw:(stream url)` - Supports many stream formats, including audio streams
 * Imgur - `http://imgur.com/a/(albumid)`
-* Custom embed - Paste the `<iframe>` or `<object>` code in the Custom Embed box
+* Custom embed - Paste the `<iframe>` or `<object>` code in the Custom Embed box and click next or end.
