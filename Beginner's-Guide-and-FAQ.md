@@ -5,7 +5,7 @@ Some extensions, such as HTTPS Everywhere cause problems with the embedded playe
 ### Q: The page loads, but doesn't connect
 There is a problem connecting your browser with the server.  Some ISPs, firewalls, or antivirus software may block or filter the ports that CyTube uses to communicate.  Try enabling 'Alternative socket connection' in the Options menu.  If that doesn't work, visit the support channel (linked below)
 
-### Q: Will you support <x> media provider?
+### Q: Will you support \<x\> media provider?
 Probably not.  Many media providers (including blip.tv and mixcloud) do not provide an API for their embedded player, and therefore it is not possible to synchronize.  Livestream sites may be supported through custom embeds in the future.
 
 ### Q: Will you add emoticons to chat?
