@@ -84,9 +84,10 @@ Names of logged-in users appear in the userlist to the left of the message area.
 
 Hover over a name in the userlist to see an popup with that user's profile photo and text.  Right click a name to get a menu for user actions:
 * Ignore - Does not display chat messages from this user
+* Rank Editor - A dropdown to easily change the user's rank (only shown if you have permission to change that person's rank)
 * Kick - Kicks the user from the channel
 * Give Leader - Makes the user the current leader of the room.  The leader can control the video playback and also has some moderation powers.  I recommend not giving out leader unless you need to seek/pause the video or you want to give someone temporary mod-like powers (having a leader is not necessary for room operation)
-* Take Leader - Returns leadership to the server.  The server has an internal timer for synchronizing the video.
+* Remove Leader - Returns leadership to the server.  The server has an internal timer for synchronizing the video.
 * Name Ban - Bans the user by name
 * IP Ban - Bans the user by IP address (and name)
 
@@ -101,6 +102,7 @@ When typing the name of someone in the channel, press tab to attempt to autocomp
 * Playlist Buttons (old) - Per request, show playlist buttons in v1 style
 * Synch - Whether or not to synchronize the video
 * Synch Accuracy - Maximum difference (in seconds) between server video time and client video time
+* Transparent wmode - Sets `wmode` to `transparent` on the YouTube player.  On most browsers this should prevent glitches where the video is always on top.  On some flash implementations, such as on Linux, it may be necessary to turn this off for performance reasons.
 * Hide Video - Hides the video frame
 * Show timestamps - Shows a timestamp of the form [HH:MM:SS] before each chat message
 * Chat Notice - Flashes "\*Chat\*" to the page title on every message rather than only when your name is said
@@ -121,6 +123,7 @@ Moderator Only:
 * Ban List - Lists all bans active in the channel.  Click the remove icon to unban a user.  For security reasons, IP addresses are obscured
 * Channel Ranks - Lists all registered members who have visited the channel.  Click the rank of any user to promote/demote them.  Rank 2 is moderator, ranks 3-9 are channel admins, rank 10 is channel owner.  You cannot promote anyone to your rank or higher.
 * Recent Connections - Lists recent logins to the channel.
+* Channel Log - Shows recently logged chat and moderator actions for the channel.
 
 # Supported Media Providers
 * YouTube - `http://youtube.com/watch?v=(videoid)` or `http://youtube.com/playlist?list=(playlistid)`
