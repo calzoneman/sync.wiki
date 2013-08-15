@@ -16,7 +16,7 @@ By default, CyTube controls synchronization on the serverside.  In order to seek
 
 
 # Support
-If you have problems or questions join [the support IRC.](http://webchat.6irc.net/?channels=chat,synchtube)
+If you have problems or questions join [the support IRC.](http://webchat.6irc.net/?channels=cytube)
 # Basic Channel Operations
 ### Registering a new channel
 1. Make sure you have registered your user account on the "Account" page
