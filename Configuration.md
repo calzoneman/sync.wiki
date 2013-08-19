@@ -1,4 +1,4 @@
-The following page aims to assist you in configuring your CyTube server.  Prior to following these instructions, you should have installed the software using the guidelines in the [Installing]() wiki page.
+The following page aims to assist you in configuring your CyTube server.  Prior to following these instructions, you should have installed the software using the guidelines in the [Installing](https://github.com/calzoneman/sync/wiki/Installing-2.4) wiki page.
 
 ## MySQL Config
 
