@@ -42,4 +42,4 @@ $ npm install
 ```
 
 ## Step 4: Configuration
-- See the wiki page for Configuration (to come)
+- See the wiki page for [Configuration](https://github.com/calzoneman/sync/wiki/Configuration)
