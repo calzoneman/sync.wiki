@@ -12,3 +12,5 @@ Before opening an issue, please try the following steps which solve common probl
 - Try another browser
 
 If your issue is solved by disabling extensions or using a different browser, please include the browsers/extensions which do not work in your issue report.
+
+If your question includes the words "doesn't work", I can guarantee that I will respond with "what do you mean 'doesn't work'?"
