@@ -56,7 +56,7 @@ var WEB_URL = "http://synch.somedomain.com:8089";
 
 ## Post-configuration
 
-You should now have a working CyTube server!  Start it up by executing `node server.js`.  You can also use the provided `run.sh` file to auto-restart the server if it crashes.
+You should now have a working CyTube server!  Start it up by executing `node index.js`.  You can also use the provided `run.sh` file to auto-restart the server if it crashes.
 
 To launch it without needing to keep your terminal open, you can use screen (`screen ./run.sh`), tmux, nohup, or similar tools.
 
