@@ -27,11 +27,18 @@ Below are explained the configuration keys:
 - `mysql-user` - The MySQL user that CyTube should authenticate as
 - `mysql-pw` - Password for `mysql-user`
 - `express-host` - If your server has multiple IPv4 addresses, you can specify which address CyTube should bind to.  The default (`0.0.0.0`) binds to all available IPs.
+- `io-host` - Equivalent to `express-host`, except for socket.io connections
+- `enable-ssl` - Whether or not to listen for secure HTTPS and WSS connections
+- `ssl-keyfile` - Path to `.key` file for your SSL certificate
+- `ssl-passphrase` - Passphrase to unlock your SSL key
+- `ssl-certfile` - Path to `.crt` file for your SSL certificate
+- `ssl-port` - Port to listen on for SSL.  Binding port 443 requires the application to be run as root.  I use port 8443, and set up an iptables rule to forward traffic from port 443 to 8443.
 - `asset-cache-ttl` - Allows you to set the duration that clients may cache web assets (in milliseconds)
 - `web-port` - The port to use for HTTP traffic **NOTE:** binding to port 80 requires root permissions
 - `io-port` - The port to use for Socket.IO traffic **NOTE:** some firewalls block websockets on port 8080
 - `ip-connection-limit` - The maximum number of Socket.IO connections that may be open at a time from the same IP address
 - `guest-login-delay` - Number of seconds required to wait between guest logins
+- `channel-save-interval` - Interval at which to save all channels (in minutes).  Default every 5 minutes.  Note that channels should be saved automatically on graceful shutdown; this feature is in case of unexpected shutdowns.
 - `trust-x-forward` - Read clients' IP addresses from the `X-Forwarded-For` header.  Only use this if you know what you are doing, because if you're not actually behind a proxy this can be used to fake IP addresses
 - `enable-mail` - Allows you to disable/enable using `nodemailer` to send password reset links
 - `mail-transport`, `mail-config` - See documentation for [nodemailer](https://github.com/andris9/Nodemailer)
@@ -40,6 +47,10 @@ Below are explained the configuration keys:
 - `ytv3apikey` - API key for using the YouTube v3 API
 - `enable-ytv3` - Uses YouTube v3 API for single video queries.  v2 is still used for playlists and searches.
 - `ytv2devkey` - Developer key for YouTube v2 API (not required - uses anonymous API by default)
+- `stat-interval` - Interval (in milliseconds) at which to record statistics datapoints
+- `stat-max-age` - Maximum age (in milliseconds) of a stat point before it is deleted
+- `alias-purge-interval` - Interval (in milliseconds) at which aliases older than `alias-max-age` will be cleared from the database
+- `alias-max-age` - Maximum age (in milliseconds) of an alias (ip, name, time triplet) record before it is deleted from the database
 
 ## CyTube client configuration
 
@@ -47,11 +58,14 @@ Now that your server's configured, we just need to change a few values so the cl
 
 - Update `IO_URL` to use your server's address and the port number you chose as `io-port`
 - Update `WEB_URL` to use your server's address and the port number you chose as `web-port`
+- If you are allowing SSL, set `ALLOW_SSL` to `true` and update `SSL_URL` with the appropriate details
 
 Example:
 ```javascript
-var IO_URL = "http://synch.somedomain.com:8443";
+var IO_URL = "http://synch.somedomain.com:8080";
 var WEB_URL = "http://synch.somedomain.com:8089";
+var SSL_URL = "http://synch.somedomain.com:8443";
+var ALLOW_SSL = true;
 ```
 
 ## Post-configuration
