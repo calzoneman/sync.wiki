@@ -79,11 +79,13 @@ The rank required to carry out various playlist controls can be adjusted using t
 
 ### The userlist
 Names of logged-in users appear in the userlist to the left of the message area.  Names appear in alphabetical order and are colored to reflect rank.  The ranks are as follows:
-* Website Administrator - Red
-* Channel Administrator - Blue (Orange on dark theme)
-* Channel Moderator - Green
-* Regular User - Black (grey on dark theme)
-* Guest - Grey
+* Website Administrator - Red (Rank 255 or higher)
+* Channel Administrator - Blue (Orange on dark theme) (Rank 3 or higher)
+* Channel Moderator - Green (Rank 2)
+* Regular User - Black (grey on dark theme) (Rank 1)
+* Guest - Grey (Rank 0)
+
+Anonymous users do not appear in the userlist, and have a rank of -1.
 
 Hover over a name in the userlist to see an popup with that user's profile photo and text.  Right click a name to get a menu for user actions:
 * Ignore - Does not display chat messages from this user
@@ -98,23 +100,32 @@ Hover over a name in the userlist to see an popup with that user's profile photo
 When typing the name of someone in the channel, press tab to attempt to autocomplete the name.  Messages which contain your name will appear highlighted.
 
 # User Options
-* Theme - Switch between different color schemes
-* User CSS - apply a custom stylesheet to the page
-* Layout - Switch between different content layouts
-* Playlist Buttons - Toggle whether playlist buttons are displayed or hidden by default (you can right click the playlist to show/hide them for individual elements)
-* Playlist Buttons (old) - Per request, show playlist buttons in v1 style
-* Synch - Whether or not to synchronize the video
-* Synch Accuracy - Maximum difference (in seconds) between server video time and client video time
-* Transparent wmode - Sets `wmode` to `transparent` on the YouTube player.  On most browsers this should prevent glitches where the video is always on top.  On some flash implementations, such as on Linux, it may be necessary to turn this off for performance reasons.
-* Hide Video - Hides the video frame
-* Show timestamps - Shows a timestamp of the form [HH:MM:SS] before each chat message
-* Chat Notice - Flashes "\*Chat\*" to the page title on every message rather than only when your name is said
-* Send Button - Adds a button below chat to click to send a message (for mobile keyboards where enter on the chatbox doesn't work)
-* Alternate Socket - Uses an experimental fallback communication layer instead of socket.io.  If the site works with socket.io (default), don't enable this
+* General
+  * Theme - Switch between different color schemes
+  * Layout - Switch between different content layouts
+  * User CSS - Apply a custom stylesheet to the page
+  * Channel CSS - Optionally ignore custom CSS from channel pages
+  * Custom JS - Optionally ignore custom Javascript from channel pages
+  * Alternate Socket - Try an alternate (non-websocket) connection that may or may not work.  If the site works with this unchecked, don't check it.
+  * SSL - If supported by the server, encrypt websocket connections and the account management/login page
+* Playback
+  * Synchronize - Whether or not to synchronize the video
+  * Synch Accuracy - Maximum difference (in seconds) between server video time and client video time
+  * Transparent wmode - Allow HTML elements to be visible over the video player.  May cause performance issues on Linux if enabled
+  * Hide video - Remove the video player from the page
+  * Playlist Buttons - Toggle whether playlist buttons are displayed or hidden by default (you can right click the playlist to show/hide them for individual elements)
+  * Playlist Buttons (old) - Per request, show playlist buttons in v1 style
+* Chat
+  * Timestamps - Shows a timestamp of the form [HH:MM:SS] before each chat message
+  * Userlist sort by rank - Sort higher ranks higher on the userlist (admin > moderator > user > guest)
+  * Userlist sort by AFK - Sort AFK users to the bottom of the userlist
+  * Chat Notice - Flashes "\*Chat\*" to the page title on every message rather than only when your name is said
+  * Chat Sound - Play a short beep in addition to changing the tab title
+  * Send Button - Adds a button below chat to click to send a message (for mobile keyboards where enter on the chatbox doesn't work)
 
-Moderator Only:
-* Modflair - Send all messages with the `/m` prefix for name color (see the `/m` command reference)
-* Join messages - Send a message whenever a user logs in
+* Moderator
+  * Modflair - Send all messages with the `/m` prefix for name color (see the `/m` command reference).  Also toggled by the 'M' button in the upper right corner of chat.
+  * Join messages - Send a message whenever a user logs in
 
 # Channel Settings
 * Channel Options - General settings for the channel.  Some can be modified by moderators while others are limited to channel admins
