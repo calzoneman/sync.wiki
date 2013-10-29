@@ -19,7 +19,7 @@ Make sure you remember the username (`some_user`), the password (`some_password`
 
 ## CyTube Server Configuration
 
-Run the server once to generate a template `cfg.json` file (it will warn you that it's generating a new configuration file): `node server.js`
+Run the server once to generate a template `cfg.json` file (it will warn you that it's generating a new configuration file): `node index.js`
 
 Below are explained the configuration keys:
 - `mysql-server` - The host address of the MySQL database.  If you installed MySQL to the same machine on which you're installing CyTube, use `localhost` or `127.0.0.1`
