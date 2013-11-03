@@ -77,7 +77,7 @@ To launch it without needing to keep your terminal open, you can use screen (`sc
 Navigate to your server address (the value of `WEB_URL`) and click Account.  Click Register and create an account for yourself.  To make this account an administrator (say the name is "admin"), do the following:
 
 ```plain
-mysql -u some_user -p
+mysql -u some_user -p sync_db
 (enter password)
 ```
 ```MySQL
