@@ -18,7 +18,7 @@ By default, CyTube controls synchronization on the serverside.  In order to seek
 # Support
 - Support for http://cytu.be or general software questions: [netchat#cytube](http://webchat.netchat.io/?channels=cytube) NOTE: This address *has changed*
     - Please note that while this channel can address general software problems, we cannot assist you with issues on 3rd party servers (e.g. TaimaTube)
-- Support for http://synchtube.6irc.net: irc.6irc.net #synchtube
+- Support for http://synchtube.6irc.net: irc.6irc.net #synchtube.  If you don't have an IRC client, you can use http://mibbit.com
 
 # Basic Channel Operations
 ### Registering a new channel
