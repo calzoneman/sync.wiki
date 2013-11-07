@@ -141,6 +141,7 @@ When typing the name of someone in the channel, press tab to attempt to autocomp
 
 # Supported Media Providers
 * YouTube - `http://youtube.com/watch?v=(videoid)` or `http://youtube.com/playlist?list=(playlistid)`
+* Google Docs Video - `http://docs.google.com/file/d/(id)/edit`
 * Vimeo - `http://vimeo.com/(videoid)`
 * Soundcloud - `http://soundcloud.com/(songname)`
 * Dailymotion - `http://dailymotion.com/video/(videoid)`
