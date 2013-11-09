@@ -141,7 +141,7 @@ When typing the name of someone in the channel, press tab to attempt to autocomp
 
 # Supported Media Providers
 * YouTube - `http://youtube.com/watch?v=(videoid)` or `http://youtube.com/playlist?list=(playlistid)`
-* Google Docs Video - `http://docs.google.com/file/d/(id)/edit`
+* Google Docs Video - `http://docs.google.com/file/d/(id)/edit` †
 * Vimeo - `http://vimeo.com/(videoid)`
 * Soundcloud - `http://soundcloud.com/(songname)`
 * Dailymotion - `http://dailymotion.com/video/(videoid)`
@@ -153,3 +153,5 @@ When typing the name of someone in the channel, press tab to attempt to autocomp
 * JWPlayer - `jw:(stream url)` - Supports many stream formats, including audio streams
 * Imgur - `http://imgur.com/a/(albumid)`
 * Custom embed - Paste the `<iframe>` or `<object>` code in the Custom Embed box and click next or end.
+
+† Google Docs videos currently have some limitations.  Google enforces an expiration time which is about 1 hour from the time you queue the video.  This should only be an issue if you queue a video longer than 1 hour, or if you attempt to watch a video more than an hour after queueing it.
