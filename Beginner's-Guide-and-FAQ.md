@@ -69,6 +69,7 @@ The rank required to carry out various playlist controls can be adjusted using t
 * `/m message` - Sends a message with your username colored to match your rank
 * `/say message` - Sends a message in large red text
 * `/mute name` - Mutes (name) in the channel.  While muted, users cannot chat or use commands, and a mute icon appears next to their name in the userlist
+* `/smute name` - Mutes (name) to all but that person in the channel. So, to the person muted it appears they are chatting, when really they are muted to everyone else. Use `/unmute name` to reverse.
 * `/unmute name` - Unmutes (name) in the channel
 * `/kick name` - Kicks (name) from the channel
 * `/ban name` - Bans (name) from entering the channel
