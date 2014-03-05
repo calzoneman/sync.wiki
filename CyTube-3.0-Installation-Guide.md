@@ -3,7 +3,9 @@
   2. Installation of prerequisites
   3. Installation of CyTube 3.0
   4. Configuration
-  5. Importing a CyTube 2.4.6 database
+  5. Running
+  6. Maintenance
+  7. Importing a CyTube 2.4.6 database
 
 # Requirements
 
