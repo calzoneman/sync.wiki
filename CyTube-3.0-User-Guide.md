@@ -1,12 +1,12 @@
 # CyTube 3.0 User Guide
 
 ## Table of Contents
-  1. [What's New](#whats-new)
-  2. [Channel UI](#channel-ui)
-  3. [Channel Management](#channel-management)
-  4. [User settings](#user-settings)
-  5. [Chat Commands](#chat-commands)
-  6. [Help/Support](#help--support)
+  1. [What's New](#wiki-whats-new)
+  2. [Channel UI](#wiki-channel-ui)
+  3. [Channel Management](#wiki-channel-management)
+  4. [User settings](#wiki-user-settings)
+  5. [Chat Commands](#wiki-chat-commands)
+  6. [Help/Support](#wiki-help--support)
 
 ## What's new
   * UI Changes
