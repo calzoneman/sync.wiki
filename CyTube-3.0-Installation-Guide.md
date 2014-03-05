@@ -9,6 +9,8 @@
 
 CyTube is relatively lightweight in terms of CPU, memory, and bandwidth usage.  However, due to the software used, it will not run on shared webhosting; it requires a VPS or dedicated server.  I recommend at least 256MB RAM for a small server (this is for both CyTube and MySQL RAM usage).  People have gotten by with less, but having sufficient RAM for MySQL to hold the database in memory will improve performance.
 
+CyTube has a standalone webserver, so it is not necessary to use Apache or another webserver to serve content.  You may use a 3rd party webserver in reverse proxy mode if you wish.  http://cytu.be runs nginx which proxies back good requests to CyTube (and takes care of blocking bad requests and rate limiting before requests even reach CyTube).  Configuring a reverse proxy is outside the scope of this guide.
+
 For the purposes of this guide, I will assume you are installing on Linux.  I have tested CyTube on Arch, Debian, Ubuntu, and CentOS, on actual hardware, OpenVZ virtualization, and KVM virtualization.  It should work on BSD but I don't have access to a BSD machine to write out installation instructions.  You will need root access to install the required software.
 
 # Installation of prerequisites
@@ -67,3 +69,43 @@ npm install
 ```
 
 # Configuration
+
+## Database
+
+You will need to log in to your MySQL server as root to create a user and database for CyTube:
+
+```
+$ mysql -u root -p
+(Enter password)
+> GRANT USAGE ON *.* TO cytube@localhost IDENTIFIED BY 'super_secure_password';
+> GRANT ALL PRIVILEGES ON cytube.* TO cytube@localhost;
+> CREATE DATABASE cytube;
+> QUIT;
+```
+
+## Configuration File
+
+First, copy the template:
+
+`cp config.template.yaml config.yaml`
+
+Next, edit `config.yaml` with your favorite text editor.  The template is well-commented with what most of the config keys are for, so I will omit explaining all of them in detail, but I would like to make a few general notes:
+
+  * The server dynamically generates links as `http://http.domain:http.port/path`.  If you want to override this, you can set `http.full-address` to the desired root.  For example, http://cytu.be runs on port 8080, but I want requests to go through nginx on port 80 rather than `http://cytu.be:8080`, so I have `full-address: 'http://cytu.be'` in the `http` block of my configuration.
+  * `http.root-domain` has to do with the way cookies work.  If your server will be accessible from multiple subdomains (e.g. `a.mysite.com`, `b.mysite.com`), then you must set the root domain to the common domain between them (e.g. `mysite.com`).
+  * As a convention, keys called `host` specify an IP address to bind to (if your server has multiple IP addresses), and keys called `domain` specify the domain name (e.g. `mysite.com`).
+  * Binding a port number below 1000 requires running the server as root.  This is one of the reasons I use nginx as a reverse proxy.
+
+# Running
+
+Congratulations, your CyTube server is now configured!  You can launch it with `node index.js`.
+
+## Persistence
+There are a few options for keeping the server running after you close your SSH session:
+  * `nohup node index.js &`
+  * screen
+  * tmux
+
+nohup, screen, and tmux are all available as packages on major distributions.  I have also provided a simple `run.sh` script that will automatically restart the server if it crashes.  On my server, I launch it as `screen ./run.sh`.
+
+On the first run, your 
