@@ -22,13 +22,13 @@ For the purposes of this guide, I will assume you are installing on Linux.  I ha
 ## Dependencies
 
 ### Debian / Ubuntu
-```sh
+```
 # apt-get update && apt-get upgrade
 # apt-get install build-essential git python mysql-server
 ```
 
 ### CentOS
-```sh
+```
 # yum update
 # yum install git openssl-devel gcc-c++ mysql-server mysql mysql-devel mysql-livs
 ```
