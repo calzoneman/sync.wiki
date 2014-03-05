@@ -134,3 +134,27 @@ You should take frequent backups in case something happens to your server.  The 
 $ mysqldump --quick --skip-lock-tables -u cytube -psupersecretpassword cytube > my_database_backup.sql
 $ tar cjf my_channels_backup.tar.bz2 chandump
 ```
+
+# Importing a CyTube 2.4.6 database
+
+CyTube 3.0 uses a slightly different database format than previous versions.  I have provided an import script which will copy data over to the new format.
+
+First, create a new database for CyTube 3:
+
+```
+$ mysql -u root -p
+(Enter password)
+> GRANT ALL PRIVILEGES ON cytube3.* TO cytube@localhost;
+> CREATE DATABASE cytube3;
+> QUIT;
+```
+
+Next, run `import.js`:
+
+```
+$ node import.js | tee output.txt
+```
+
+The `| tee output.txt` saves all console output to a file so you can inspect it for errors if necessary.  Enter the appropriate database details, and wait for the script to import.  It will log everything it imports.
+
+Once the import script has finished, you can begin using CyTube 3.  Be sure to inspect for errors before you delete any data from your CyTube 2 database!
