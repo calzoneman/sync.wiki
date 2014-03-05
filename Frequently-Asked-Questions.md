@@ -16,6 +16,15 @@ For providers that *do* provide an API that supports synchronization, I need to 
 
 By default, CyTube controls synchronization on the serverside.  In order to seek or pause the video, you must give yourself control of the video.  Right click your name on the userlist, and select 'Give Leader' to assign control of the playback to your client.
 
+### Will you add feature \<x\>?
+
+It depends.  I am open to new ideas from the community, but there are a lot of factors that go into my decision to add or not add a feature, beyond just whether or not it would be cool:
+  * Is it useful to everyone, or just a few people?
+  * Will it require a lot of work to implement?
+  * Will it add significant complexity to the code?
+  * Will it place additional strain on the server or on clients' browsers?
+  * Does it fit in well with existing features?
+
 ### Other questions
 - Support for http://cytu.be or general software questions: [6irc#cytube](http://webchat.6irc.net/?channels=cytube)
     - Please note that while this channel can address general software problems, we cannot assist you with issues on 3rd party servers (e.g. TaimaTube)
