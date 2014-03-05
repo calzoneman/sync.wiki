@@ -35,7 +35,9 @@ Please make sure that during the installation of MySQL, you choose a secure pass
 
 ## node.js
 
-Retrieve the latest source tarball from http://nodejs.org/.  At the time of writing, this is `node-v0.10.26.tar.gz`.  **WARNING:** Do **not** install the node package in Debian's repository.  It is horrendously out of date and will not work.  The Arch package `nodejs` in [community] is kept up to date.
+Retrieve the latest source tarball from http://nodejs.org/.  At the time of writing, this is `node-v0.10.26.tar.gz`.
+
+**WARNING:** Do **not** install the node package in Debian's repository.  It is horrendously out of date and will not work.  The Arch package `nodejs` in [community] is kept up to date.
 
 ```
 $ tar xf node-v0.10.26.tar.gz
@@ -51,7 +53,7 @@ If your processor has multiple cores, you can speed up compilation by passing th
 
 ## User account
 
-You should set up a user account that the CyTube process will run as.  Don't use root.  Just don't.  You can use your user account, or add a new one (there are plenty of guides on how to add a new user on <insert distribution name here>).
+You should set up a user account that the CyTube process will run as.  Don't use root.  Just don't.  You can use your user account, or add a new one (there are plenty of guides on how to add a new user on your favorite distribution).
 
 ## Cloning from git
 
