@@ -31,7 +31,7 @@ Please make sure that during the installation of MySQL, you choose a secure pass
 
 ## node.js
 
-Retrieve the latest source tarball from http://nodejs.org/.  At the time of writing, this is `node-v0.10.26.tar.gz`.  **WARNING: ** Do **not** install the node package in Debian's repository.  It is horrendously out of date and will not work.  The Arch package `nodejs` in [community] is kept up to date.
+Retrieve the latest source tarball from http://nodejs.org/.  At the time of writing, this is `node-v0.10.26.tar.gz`.  **WARNING:** Do **not** install the node package in Debian's repository.  It is horrendously out of date and will not work.  The Arch package `nodejs` in [community] is kept up to date.
 
 ```
 $ tar xf node-v0.10.26.tar.gz
@@ -42,3 +42,28 @@ $ sudo make install
 ```
 
 If your processor has multiple cores, you can speed up compilation by passing the `-j(#cores)` flag to the `make` step, for example on a quad core `make -j4`.
+
+# Installation of CyTube 3.0
+
+## User account
+
+You should set up a user account that the CyTube process will run as.  Don't use root.  Just don't.  You can use your user account, or add a new one (there are plenty of guides on how to add a new user on <insert distribution name here>).
+
+## Cloning from git
+
+`cd` to the directory where you want your CyTube server.  Execute the following command to download the code from the Git repository:
+
+```
+$ git clone -b 3.0 https://github.com/calzoneman/sync
+```
+
+You can optionally specify a folder name after the repository URL to rename the folder something else instead of `sync`.
+
+## NPM dependencies
+
+```
+cd sync
+npm install
+```
+
+# Configuration
