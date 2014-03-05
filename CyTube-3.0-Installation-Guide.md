@@ -22,13 +22,13 @@ For the purposes of this guide, I will assume you are installing on Linux.  I ha
 ## Dependencies
 
 ### Debian / Ubuntu
-```
+```sh
 # apt-get update && apt-get upgrade
 # apt-get install build-essential git python mysql-server
 ```
 
 ### CentOS
-```
+```sh
 # yum update
 # yum install git openssl-devel gcc-c++ mysql-server mysql mysql-devel mysql-livs
 ```
@@ -41,7 +41,7 @@ Retrieve the latest source tarball from http://nodejs.org/.  At the time of writ
 
 **WARNING:** Do **not** install the node package in Debian's repository.  It is horrendously out of date and will not work.  The Arch package `nodejs` in [community] is kept up to date.
 
-```
+```sh
 $ tar xf node-v0.10.26.tar.gz
 $ cd node-v0.10.26
 $ ./configure
@@ -61,7 +61,7 @@ You should set up a user account that the CyTube process will run as.  Don't use
 
 `cd` to the directory where you want your CyTube server.  Execute the following command to download the code from the Git repository:
 
-```
+```sh
 $ git clone -b 3.0 https://github.com/calzoneman/sync
 ```
 
@@ -69,7 +69,7 @@ You can optionally specify a folder name after the repository URL to rename the 
 
 ## NPM dependencies
 
-```
+```sh
 cd sync
 npm install
 ```
@@ -80,7 +80,7 @@ npm install
 
 You will need to log in to your MySQL server as root to create a user and database for CyTube:
 
-```
+```sql
 $ mysql -u root -p
 (Enter password)
 > GRANT USAGE ON *.* TO cytube@localhost IDENTIFIED BY 'super_secure_password';
@@ -108,7 +108,7 @@ Congratulations, your CyTube server is now configured!  You can launch it with `
 
 Once you have registered your first account, you can use the following commands to assign yourself site admin rights:
 
-```
+```sql
 $ mysql -u cytube -p
 (enter password)
 > UPDATE `users` SET global_rank=255 WHERE name='calzoneman';
@@ -134,7 +134,7 @@ CyTube is actively developed and updates frequently to fix bugs and add new feat
 
 You should take frequent backups in case something happens to your server.  The database and channel data can be backed up like so:
 
-```
+```sh
 $ mysqldump --quick --skip-lock-tables -u cytube -psupersecretpassword cytube > my_database_backup.sql
 $ tar cjf my_channels_backup.tar.bz2 chandump
 ```
@@ -145,7 +145,7 @@ CyTube 3.0 uses a slightly different database format than previous versions.  I 
 
 First, create a new database for CyTube 3:
 
-```
+```sql
 $ mysql -u root -p
 (Enter password)
 > GRANT ALL PRIVILEGES ON cytube3.* TO cytube@localhost;
@@ -155,7 +155,7 @@ $ mysql -u root -p
 
 Next, run `import.js`:
 
-```
+```sh
 $ node import.js | tee output.txt
 ```
 
