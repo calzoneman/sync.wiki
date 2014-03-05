@@ -98,7 +98,17 @@ Next, edit `config.yaml` with your favorite text editor.  The template is well-c
 
 # Running
 
-Congratulations, your CyTube server is now configured!  You can launch it with `node index.js`.
+Congratulations, your CyTube server is now configured!  You can launch it with `node index.js`.  On the first run, your server will initialize the database, log files, and channel data folders.  You should be able to connect to your server on the port specified.
+
+Once you have registered your first account, you can use the following commands to assign yourself site admin rights:
+
+```
+$ mysql -u cytube -p
+(enter password)
+> UPDATE `users` SET global_rank=255 WHERE name='calzoneman';
+```
+
+Any rank >= 255 has site administrator permissions.
 
 ## Persistence
 There are a few options for keeping the server running after you close your SSH session:
@@ -108,4 +118,17 @@ There are a few options for keeping the server running after you close your SSH 
 
 nohup, screen, and tmux are all available as packages on major distributions.  I have also provided a simple `run.sh` script that will automatically restart the server if it crashes.  On my server, I launch it as `screen ./run.sh`.
 
-On the first run, your 
+# Maintenance
+
+## Git updates
+
+CyTube is actively developed and updates frequently to fix bugs and add new features.  Git provides a convenient way for you to keep up with these updates.  `cd` to the directory containing CyTube, and execute `git pull` to retrieve the latest code.  If you have made modifications to any files, you may encounter a merge conflict.  After pulling, restart the server for changes to take effect.
+
+## Backups
+
+You should take frequent backups in case something happens to your server.  The database and channel data can be backed up like so:
+
+```
+$ mysqldump --quick --skip-lock-tables -u cytube -psupersecretpassword cytube > my_database_backup.sql
+$ tar cjf my_channels_backup.tar.bz2 chandump
+```
