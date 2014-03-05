@@ -1,11 +1,11 @@
 # Table of Contents
-  1. Requirements
-  2. Installation of prerequisites
-  3. Installation of CyTube 3.0
-  4. Configuration
-  5. Running
-  6. Maintenance
-  7. Importing a CyTube 2.4.6 database
+  1. [Requirements](#wiki-requirements)
+  2. [Installation of prerequisites](#wiki-installation-of-prerequisites)
+  3. [Installation of CyTube 3.0](#wiki-installation-of-cytube-30)
+  4. [Configuration](#wiki-configuration)
+  5. [Running](#wiki-running)
+  6. [Maintenance](#wiki-maintenance)
+  7. [Importing a CyTube 2.4.6 database](#wiki-importing-a-cytube-246-database)
 
 # Requirements
 
