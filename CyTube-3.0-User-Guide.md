@@ -6,7 +6,8 @@
   3. [Channel Management](#wiki-channel-management)
   4. [User settings](#wiki-user-settings)
   5. [Chat Commands](#wiki-chat-commands)
-  6. [Help/Support](#wiki-help--support)
+  6. [Supported Media Providers](#wiki-supported-media-providers)
+  7. [Help/Support](#wiki-help--support)
 
 ## What's new
   * UI Changes
