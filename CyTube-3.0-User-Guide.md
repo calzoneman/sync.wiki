@@ -305,6 +305,25 @@ By default, channels come with a few default chat filters that can be used for f
   * `` `message` `` - `message` (monospace, code text)
   * `~~message~~` - ~~message~~
 
+##  Supported Media Providers
+* YouTube - `http://youtube.com/watch?v=(videoid)` or `http://youtube.com/playlist?list=(playlistid)`
+* Google Docs Video - `http://docs.google.com/file/d/(id)/edit` †
+* Vimeo - `http://vimeo.com/(videoid)`††
+* Soundcloud - `http://soundcloud.com/(songname)`
+* Dailymotion - `http://dailymotion.com/video/(videoid)`
+* TwitchTV - `http://twitch.tv/(stream)`
+* JustinTV - `http://justin.tv/(stream)`
+* Livestream - `http://livestream.com/(stream)`
+* UStream - `http://ustream.tv/(channel)`
+* RTMP Livestreams - `rtmp://(stream server)`
+* JWPlayer - `jw:(stream url)` - Supports many stream formats, including audio streams
+* Imgur - `http://imgur.com/a/(albumid)`
+* Custom embed - Paste the `<iframe>` or `<object>` code in the Custom Embed box and click next or end.
+
+† Google Docs videos currently have some limitations.  Google enforces an expiration time which is about 1 hour from the time you queue the video.  This should only be an issue if you queue a video longer than 1 hour, or if you attempt to watch a video more than an hour after queueing it.
+
+†† Vimeo blocked video embeds on cytu.be due to a large influx of copyright claims.  As a result, cytu.be uses a custom player for Vimeo content.
+
 ## Help / Support
 
 If you need help, feel free to join [irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube).  `calzoneman` and `nuclearace` are the people to look for.  If no one is around, you may email `cyzon@cytu.be` or `nuclearace@cytu.be`.
