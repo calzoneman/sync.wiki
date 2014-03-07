@@ -161,6 +161,6 @@ $ node import.js | tee output.txt
 
 The `| tee output.txt` saves all console output to a file so you can inspect it for errors if necessary.  Enter the appropriate database details, and wait for the script to import.  It will log everything it imports.
 
-Copy the chandump folder from your old CyTube Directory to your CyTube 3 folder.
+Copy the `chandump` folder from your old CyTube Directory to your CyTube 3 folder.
 
 Once the import script has finished, you can begin using CyTube 3.  Be sure to inspect for errors before you delete any data from your CyTube 2 database!
