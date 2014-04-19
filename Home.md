@@ -9,3 +9,5 @@ Guidelines for issue reporting: https://github.com/calzoneman/sync/wiki/Reportin
 Installation (v2.4.6 - OUTDATED): https://github.com/calzoneman/sync/wiki/Installing
 
 Beginner's Guide (v2.x - OUTDATED): https://github.com/calzoneman/sync/wiki/Beginner%27s-Guide-and-FAQ
+
+Cytube Bot: - https://github.com/nuclearace/cyNaoko
