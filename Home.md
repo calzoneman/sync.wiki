@@ -11,3 +11,5 @@ Installation (v2.4.6 - OUTDATED): https://github.com/calzoneman/sync/wiki/Instal
 Beginner's Guide (v2.x - OUTDATED): https://github.com/calzoneman/sync/wiki/Beginner%27s-Guide-and-FAQ
 
 Cytube Bot: - https://github.com/nuclearace/cyNaoko
+
+Alternative Cytube Bot (More active development): - https://github.com/nuclearace/CytubeBot
