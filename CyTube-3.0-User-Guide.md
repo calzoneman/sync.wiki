@@ -201,7 +201,7 @@ This is analagous to Ignore Channel CSS.  If enabled, it will not run any custom
 
 #### Encrypt connection with SSL
 
-If enabled, websocket traffic will be sent over an encrypted channel using SSL.  This checkbox will be disabled if the server does not support SSL connections.
+This option is deprecated.  Instead, the client will automatically connect using SSL if the server supports it.
 
 ### Playback
 
@@ -217,7 +217,7 @@ This is the number of seconds representing how close your video will be synchron
 
 The `wmode=transparent` parameter on the video player allows elements to be rendered over the video like normal.  However, on some implementations of Flash (e.g. Linux), this is extremely laggy, so I added this option to force an opaque `wmode`.
 
-#### Use JWPlayer for h.264 playback
+#### Use Flash for h.264 playback
 
 Since Vimeo banned cytu.be from embeds, Vimeo playback is currently supported via direct links to h.264 encoded video files.  Some browsers, including Chrome and as of version 29, Firefox, support native h.264 playback via the `<video>` tag.  However, others must rely on a third-party Flash plugin to decode the video.  CyTube attempts to autodetect whether your browser supports native playback, but if Vimeo videos aren't loading, you can try manually enabling this setting.
 
@@ -251,13 +251,13 @@ If enabled, all admins will be sorted to the top of the userlist, followed by mo
 
 If enabled, users marked as AFK will appear at the bottom of the userlist.
 
-#### Ping on all new messages
+#### Blink page title on new messages
 
-By default, you will be pinged (tab title will flash `*Chat*` and if you have the sound option enabled, a sound will play) only if your name is mentioned in chat.  By enabling this option, you can be notified whenever *any* new message is sent in chat.
+This option controls whether the page title will flash (alternates between chatroom title and `*Chat*`) when certain conditions occur.  If set to 'always', it will flash on every new message.  If set to 'only when I am mentioned or PMed', it will only flash if your name is present in the message, or the message is a PM.  If set to 'never', the page title will not be flashed for any message.  Please note this applies only when CyTube is not the active window.
 
-#### Play a sound when pinged
+#### Blink page title on new messages
 
-Plays a short noise when you are pinged (see above)
+Same as above, but for playing a notification sound.
 
 #### Add a send button to chat
 
@@ -272,6 +272,10 @@ Color your username when you send a chat message, based on your rank.
 #### Show join messages
 
 Show a small message whenever a user joins the channel.
+
+#### Show shadowmuted messages
+
+When a user is shadowmuted, their chat is only visible to other shadowmuted users by default.  If you check this option, you will see messages from shadowmuted users, but dimmed and with a strikethrough.
 
 ## Chat Commands
 
@@ -289,8 +293,11 @@ Show a small message whenever a user joins the channel.
   * `/smute <user>` - Shadow mutes a user.  They will still receive their own chat messages, but nobody else will and they will not appear muted except to moderators.
   * `/unmute <user>` - Unmutes a user.  This will unmute both muted and smuted users.
   * `/kick <user> [<reason>]` - Kicks a user, optionally providing a kick reason
+  * `/kickanons` - Kicks all anonymous users from the channel
   * `/ban <user> [<reason>]` - Bans a user by name, optionall providing a ban reason
   * `/ipban <user> [<reason>]` - Bans a user and all IP addresses they've used in the past month, optionally providing a ban reason.
+  * `/ipban <user> range [<reason>] - Bans an IP range (/24 block for IPv4 or /64 block for IPv6)
+  * `/ipban <user> wrange [<reason>] - Bans a wider IP range (/16 block for IPv4, /48 block for IPv6)
   * `/clear` - Clears the chat buffer.
   * `/clean <user>` - Removes all playlist entries from the given user.
   * `/cleantitle <title>` - Removes all playlist entries that match the given title.
@@ -321,7 +328,7 @@ By default, channels come with a few default chat filters that can be used for f
 * Imgur - `http://imgur.com/a/(albumid)`
 * Custom embed - Paste the `<iframe>` or `<object>` code in the Custom Embed box and click next or end.
 
-† Google Docs videos currently have some limitations.  Google enforces an expiration time which is about 1 hour from the time you queue the video.  This should only be an issue if you queue a video longer than 1 hour, or if you attempt to watch a video more than an hour after queueing it.
+† ~~Google Docs videos currently have some limitations.  Google enforces an expiration time which is about 1 hour from the time you queue the video.  This should only be an issue if you queue a video longer than 1 hour, or if you attempt to watch a video more than an hour after queueing it.~~  As of CyTube 3.1, it is no longer necessary to manually refresh Google Docs videos.  They are refreshed automatically.
 
 †† Vimeo blocked video embeds on cytu.be due to a large influx of copyright claims.  As a result, cytu.be uses a custom player for Vimeo content.
 
