@@ -296,8 +296,8 @@ When a user is shadowmuted, their chat is only visible to other shadowmuted user
   * `/kickanons` - Kicks all anonymous users from the channel
   * `/ban <user> [<reason>]` - Bans a user by name, optionall providing a ban reason
   * `/ipban <user> [<reason>]` - Bans a user and all IP addresses they've used in the past month, optionally providing a ban reason.
-  * `/ipban <user> range [<reason>] - Bans an IP range (/24 block for IPv4 or /64 block for IPv6)
-  * `/ipban <user> wrange [<reason>] - Bans a wider IP range (/16 block for IPv4, /48 block for IPv6)
+  * `/ipban <user> range [<reason>]` - Bans an IP range (/24 block for IPv4 or /64 block for IPv6)
+  * `/ipban <user> wrange [<reason>]` - Bans a wider IP range (/16 block for IPv4, /48 block for IPv6)
   * `/clear` - Clears the chat buffer.
   * `/clean <user>` - Removes all playlist entries from the given user.
   * `/cleantitle <title>` - Removes all playlist entries that match the given title.
