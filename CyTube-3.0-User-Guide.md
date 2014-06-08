@@ -327,6 +327,7 @@ By default, channels come with a few default chat filters that can be used for f
 * JWPlayer - `jw:(stream url)` - Supports many stream formats, including audio streams
 * Imgur - `http://imgur.com/a/(albumid)`
 * Custom embed - Paste the `<iframe>` or `<object>` code in the Custom Embed box and click next or end.
+* Direct link video/audio files - Requires ffmpeg to be enabled on the server.  Supported file types are webm, mp4 (h264), ogg/theora, ogg/vorbis, mp3.
 
 † ~~Google Docs videos currently have some limitations.  Google enforces an expiration time which is about 1 hour from the time you queue the video.  This should only be an issue if you queue a video longer than 1 hour, or if you attempt to watch a video more than an hour after queueing it.~~  As of CyTube 3.1, it is no longer necessary to manually refresh Google Docs videos.  They are refreshed automatically.
 
