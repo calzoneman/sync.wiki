@@ -329,7 +329,7 @@ By default, channels come with a few default chat filters that can be used for f
 * Custom embed - Paste the `<iframe>` or `<object>` code in the Custom Embed box and click next or end.
 * Direct link video/audio files - Requires ffmpeg to be enabled on the server.  Supported file types are webm, mp4 (h264), ogg/theora, ogg/vorbis, mp3.
 
-† ~~Google Docs videos currently have some limitations.  Google enforces an expiration time which is about 1 hour from the time you queue the video.  This should only be an issue if you queue a video longer than 1 hour, or if you attempt to watch a video more than an hour after queueing it.~~  As of CyTube 3.1, it is no longer necessary to manually refresh Google Docs videos.  They are refreshed automatically.
+† Google Docs/Drive video is currently affected by a bug that causes videos longer than 1 hour to be unplayable (regardless of whether they are viewed on CyTube).  This issue is being monitored, but for now Google Docs videos must be 59 minutes or less in order to be played.
 
 †† Vimeo blocked video embeds on cytu.be due to a large influx of copyright claims.  As a result, cytu.be uses a custom player for Vimeo content.
 
