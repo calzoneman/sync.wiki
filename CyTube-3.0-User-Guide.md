@@ -320,7 +320,6 @@ By default, channels come with a few default chat filters that can be used for f
 * Soundcloud - `http://soundcloud.com/(songname)`
 * Dailymotion - `http://dailymotion.com/video/(videoid)`
 * TwitchTV - `http://twitch.tv/(stream)`
-* JustinTV - `http://justin.tv/(stream)`
 * Livestream - `http://livestream.com/(stream)`
 * UStream - `http://ustream.tv/(channel)`
 * RTMP Livestreams - `rtmp://(stream server)`
