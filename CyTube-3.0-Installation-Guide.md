@@ -13,24 +13,22 @@ This guide will walk you through installing and configuring CyTube on a Linux se
 
 CyTube is relatively lightweight in terms of CPU, memory, and bandwidth usage.  However, due to the software used, it will not run on shared webhosting; it requires a VPS or dedicated server.  I recommend at least 256MB RAM for a small server (this is for both CyTube and MySQL RAM usage).  People have gotten by with less, but having sufficient RAM for MySQL to hold the database in memory will improve performance.
 
-CyTube has a standalone webserver, so it is not necessary to use Apache or another webserver to serve content.  You may use a 3rd party webserver in reverse proxy mode if you wish.  http://cytu.be runs nginx which proxies back good requests to CyTube (and takes care of blocking bad requests and rate limiting before requests even reach CyTube).  Configuring a reverse proxy is outside the scope of this guide.
+CyTube has a standalone webserver, so it is not necessary to use Apache or another webserver to serve content.  You may use a 3rd party webserver in reverse proxy mode if you wish. [cytu.be](http://cytu.be) runs nginx, which proxies back good requests to CyTube (and takes care of blocking bad requests and rate limiting before requests even reach CyTube).  Configuring a reverse proxy is outside the scope of this guide.
 
 For the purposes of this guide, I will assume you are installing on Linux.  I have tested CyTube on Arch, Debian, Ubuntu, and CentOS, on actual hardware, OpenVZ virtualization, and KVM virtualization.  It should work on BSD but I don't have access to a BSD machine to write out installation instructions.  You will need root access to install the required software.
 
 # Installation of prerequisites
-
 ## Dependencies
-
 ### Debian / Ubuntu
-```
-# apt-get update && apt-get upgrade
-# apt-get install build-essential git python mysql-server
+```sh
+apt-get update && apt-get upgrade
+apt-get install build-essential git python mysql-server
 ```
 
 ### CentOS
-```
-# yum update
-# yum install git openssl-devel gcc-c++ mysql-server mysql mysql-devel mysql-livs
+```sh
+yum update
+yum install git openssl-devel gcc-c++ mysql-server mysql mysql-devel mysql-livs
 ```
 
 Please make sure that during the installation of MySQL, you choose a secure password for the root user.
@@ -42,11 +40,11 @@ Retrieve the latest source tarball from http://nodejs.org/.  At the time of writ
 **WARNING:** Do **not** install the node package in Debian's repository.  It is horrendously out of date and will not work.  The Arch package `nodejs` in [community] is kept up to date.
 
 ```sh
-$ tar xf node-v0.10.26.tar.gz
-$ cd node-v0.10.26
-$ ./configure
-$ make
-$ sudo make install
+tar xf node-v0.10.26.tar.gz
+cd node-v0.10.26
+./configure
+make
+sudo make install
 ```
 
 If your processor has multiple cores, you can speed up compilation by passing the `-j(#cores)` flag to the `make` step, for example on a quad core `make -j4`.
@@ -62,7 +60,7 @@ You should set up a user account that the CyTube process will run as.  Don't use
 `cd` to the directory where you want your CyTube server.  Execute the following command to download the code from the Git repository:
 
 ```sh
-$ git clone -b 3.0 https://github.com/calzoneman/sync
+git clone -b 3.0 https://github.com/calzoneman/sync
 ```
 
 You can optionally specify a folder name after the repository URL to rename the folder something else instead of `sync`.
@@ -80,20 +78,25 @@ npm install
 
 You will need to log in to your MySQL server as root to create a user and database for CyTube:
 
+```sh
+mysql -u root -p
+# ENTER PASSWORD
+```
+
 ```sql
-$ mysql -u root -p
-(Enter password)
-> GRANT USAGE ON *.* TO cytube@localhost IDENTIFIED BY 'super_secure_password';
-> GRANT ALL PRIVILEGES ON cytube.* TO cytube@localhost;
-> CREATE DATABASE cytube;
-> QUIT;
+GRANT USAGE ON *.* TO cytube@localhost IDENTIFIED BY 'super_secure_password';
+GRANT ALL PRIVILEGES ON cytube.* TO cytube@localhost;
+CREATE DATABASE cytube;
+QUIT;
 ```
 
 ## Configuration File
 
 First, copy the template:
 
-`cp config.template.yaml config.yaml`
+```sh
+cp config.template.yaml config.yaml
+```
 
 Next, edit `config.yaml` with your favorite text editor.  The template is well-commented with what most of the config keys are for, so I will omit explaining all of them in detail, but I would like to make a few general notes:
 
@@ -108,13 +111,16 @@ Congratulations, your CyTube server is now configured!  You can launch it with `
 
 Once you have registered your first account, you can use the following commands to assign yourself site admin rights:
 
-```sql
-$ mysql -u cytube -p
-(enter password)
-> UPDATE `users` SET global_rank=255 WHERE name='calzoneman';
+```sh
+mysql -u cytube -p
+# ENTER PASSWORD
 ```
 
-Any rank >= 255 has site administrator permissions.
+```sql
+UPDATE `users` SET global_rank=255 WHERE name='calzoneman';
+```
+
+Any rank >= `255` has site administrator permissions.
 
 ## Persistence
 There are a few options for keeping the server running after you close your SSH session:
@@ -135,8 +141,8 @@ CyTube is actively developed and updates frequently to fix bugs and add new feat
 You should take frequent backups in case something happens to your server.  The database and channel data can be backed up like so:
 
 ```sh
-$ mysqldump --quick --skip-lock-tables -u cytube -psupersecretpassword cytube > my_database_backup.sql
-$ tar cjf my_channels_backup.tar.bz2 chandump
+mysqldump --quick --skip-lock-tables -u cytube -psupersecretpassword cytube > my_database_backup.sql
+tar cjf my_channels_backup.tar.bz2 chandump
 ```
 
 # Importing a CyTube 2.4.6 database
@@ -145,18 +151,21 @@ CyTube 3.0 uses a slightly different database format than previous versions.  I 
 
 First, create a new database for CyTube 3:
 
+```sh
+mysql -u root -p
+# ENTER PASSWORD
+```
+
 ```sql
-$ mysql -u root -p
-(Enter password)
-> GRANT ALL PRIVILEGES ON cytube3.* TO cytube@localhost;
-> CREATE DATABASE cytube3;
-> QUIT;
+GRANT ALL PRIVILEGES ON cytube3.* TO cytube@localhost;
+CREATE DATABASE cytube3;
+QUIT;
 ```
 
 Next, run `import.js`:
 
 ```sh
-$ node import.js | tee output.txt
+node import.js | tee output.txt
 ```
 
 The `| tee output.txt` saves all console output to a file so you can inspect it for errors if necessary.  Enter the appropriate database details, and wait for the script to import.  It will log everything it imports.
