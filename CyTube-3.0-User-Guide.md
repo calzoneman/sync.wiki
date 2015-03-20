@@ -315,7 +315,7 @@ By default, channels come with a few default chat filters that can be used for f
 
 ##  Supported Media Providers
 * YouTube - `http://youtube.com/watch?v=(videoid)` or `http://youtube.com/playlist?list=(playlistid)`
-* Google Docs Video - `http://docs.google.com/file/d/(id)/edit` †
+* Google Docs Video - `http://docs.google.com/file/d/(id)/edit` or `https://drive.google.com/open?id=(id)` †
 * Vimeo - `http://vimeo.com/(videoid)`††
 * Soundcloud - `http://soundcloud.com/(songname)`
 * Dailymotion - `http://dailymotion.com/video/(videoid)`
