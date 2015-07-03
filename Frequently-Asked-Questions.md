@@ -1,31 +1,159 @@
-### Help!  I can visit the website, but the video and chat won't load!
+Frequently Asked Questions
+==========================
 
-There is a problem with the websocket connection between your browser and the server.  Often this means it has been blocked by a browser extension (NoScript), firewall, antivirus, or (in rare cases) your internet service provider.  Try changing the configurations of any firewalls and antivirus, or temporarily disable them to see if the site loads.
+## Table of Contents ##
 
-### The site loads fine, but videos won't synchronize.
+  - [Which media providers are supported?](#which-media-providers-are-supported)
+  - [For direct links, why can't I add MKV, AVI, or some other video
+    format?](#for-direct-links-why-cant-i-add-mkv-avi-or-some-other-video-format)
+  - [Why can't I add a direct link from
+    Putlocker?](#why-cant-i-add-a-direct-link-from-putlocker)
+  - [Why can't I pause or seek the video?](#why-cant-i-pause-or-seek-the-video)
+  - [Why does every video come up as
+    "youtube.com/devicesupport"?](#why-does-every-video-come-up-as-youtubecomdevicesupport)
+  - [Can you add a new media provider?](#can-you-add-a-new-media-provider)
+  - [How can I set a background image/customize my
+    channel?](#how-can-i-set-a-background-imagecustomize-my-channel)
+  - [Why does the video show "Video format or MIME type not
+    supported"?](#why-does-the-video-show-video-format-or-mime-type-not-supported)
+  - [Why don't chat and the video load when I join a
+    channel?](#why-dont-chat-and-the-video-load-when-i-join-a-channel)
 
-This is an issue with the browser rather than CyTube.  Try disabling browser extensions to see if any of them are causing the issue.  You can also try using YouTube's [HTML5 player](http://youtube.com/html5).
+### Don't see your question here? ###
 
-### Will you add support for \<x\> media provider?
+Community support for CyTube is provided on
+[6IRC](http://webchat.6irc.net/?channels=cytube).  Please be patient; users in
+the support channel may not respond immediately.  Most of the users in the
+channel are in the United States, so if you have trouble getting a response,
+please try to come during USA daytime hours.
 
-Probably not.  Many media providers (including blip.tv and mixcloud) do not provide an API for their embedded player, and therefore it is not possible to synchronize.  For livestream sites, use the custom embed feature, as most streaming sites supply you with the embed code needed.
+You can also get support for CyTube via email.  CyTube is developed by
+[calzoneman/cyzon](mailto:cyzon@cytu.be), but
+[nuclearace](mailto:nuclearace@cytu.be) is also an administrator, and can help
+with common problems and questions.
 
-For providers that *do* provide an API that supports synchronization, I need to have enough people interested in it to justify spending development time implementing it and adding more complexity to the code.
+## Which media providers are supported? ##
 
-### How do I seek/pause the video?  It keeps jumping back!
+**Video Providers**
 
-By default, CyTube controls synchronization on the serverside.  In order to seek or pause the video, you must give yourself control of the video.  Right click your name on the userlist, and select 'Give Leader' to assign control of the playback to your client.
+  - YouTube:
+    * Single video: `https://www.youtube.com/watch?v=(video id)` or
+      `https://youtu.be/(video id)`
+    * Playlist: `https://www.youtube.com/playlist?list=(playlist id)`
+  - Vimeo
+  - Dailymotion
+  - Google Drive: `https://docs.google.com/file/d/(doc id)/edit` or
+    `https://drive.google.com/open?id=(doc id)`
+    * Find the video in your drive, right click it, click "Share...", then click
+      "Get shareable link".
+  - Google+: `https://plus.google.com/photos/(user id)/albums/(album id)/(photo
+    id)`
+    * Post the video on Google+, then right click the preview and copy the link.
 
-### Will you add feature \<x\>?
+**Audio Providers**
 
-It depends.  I am open to new ideas from the community, but there are a lot of factors that go into my decision to add or not add a feature, beyond just whether or not it would be cool:
-  * Is it useful to everyone, or just a few people?
-  * Will it require a lot of work to implement?
-  * Will it add significant complexity to the code?
-  * Will it place additional strain on the server or on clients' browsers?
-  * Does it fit in well with existing features?
+  - Soundcloud
 
-### Other questions
-- Support for http://cytu.be or general software questions: [6irc#cytube](http://webchat.6irc.net/?channels=cytube)
-    - Please note that while this channel can address general software problems, we cannot assist you with issues on 3rd party servers (e.g. TaimaTube)
-- Support for http://synchtube.6irc.net: [6irc#synchtube](http://webchat.6irc.net/?channels=synchtube)
+**Streaming Providers**
+
+  - Twitch
+  - Hitbox
+  - Livestream.com
+  - Ustream
+  - RTMP streams: `rtmp://(stream link)`
+
+**Misc**
+
+  - H.264 encoded MP4 and FLV, VP8/VP9 encoded WebM, and Ogg/Theora videos can
+    be added as a direct link to the video file.†
+    * If you are trying to share a video that's on your computer, you will first
+      need to upload it to a suitable host.  Unless you are running your own
+      webserver (most public file hosting sites will not work), you are better
+      off using one of the other video providers listed above.
+  - MP3 and Ogg/Vorbis audio files can be added as a direct link to the audio
+    file.†
+  - `<iframe>` embeds from other websites can be embedded, however **these
+    cannot be synchronized**.
+
+† Direct links can only be added when ffmpeg is installed on the server and
+enabled in the CyTube configuration file.  Additionally, these are just the
+codecs that are accepted by CyTube; if you are using an old version of ffmpeg
+then some of these supported codecs may result in errors (e.g. VP9 is not
+readable by the version of libav-tools in Debian wheezy stable).
+
+## For direct links, why can't I add MKV, AVI, or some other video format? ##
+
+While the server backend could potentially support a large number of formats for
+raw video files, CyTube is limited by the kinds of videos that can be played on
+modern browsers.  Without requiring special plugins, most HTML5 compliant
+browsers can only play MP4/H.264, WebM/VP8, WebM/VP9, and Ogg/Theora videos.
+See
+[MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats#AutoCompatibilityTable)
+for a table of browser support.
+
+For best results, use MP4/H.264 videos as these are supported by most browsers
+and can also be played by the fallback flash player.
+
+## Why can't I add a direct link from Putlocker? ##
+
+Some websites, such as Putlocker, restrict access to the video link to your
+specific IP address.  These links cannot be added to CyTube, since CyTube is not
+able to access them.
+
+## Why can't I pause or seek the video? ##
+
+CyTube controls the video playback with a timer on the server in order to
+provide smooth playback and prevent accidental clicks by channel moderators
+from interrupting the video for other people.  However, if you need to control
+the video, you can right click your name in the userlist and click "Give
+Leader".  While you are leader, you will be able to pause/unpause and seek the
+video.  When you're done, right click your name again and click "Take Leader".
+
+## Why does every video come up as "youtube.com/devicesupport"? ##
+
+You may see this message if you are running an outdated version of CyTube, or
+have not updated your configuration since the YouTube API switch.  YouTube
+deprecated version 2 of their API in April 2015.  CyTube needs to be updated and
+configured to use version 3 of the API.
+
+## Can you add a new media provider? ##
+
+Probably not.  Most media providers that are requested do not have a
+synchronization API, hence they cannot be synchronized on CyTube.  However, if a
+provider does meet the requirements and has sufficient demand, I will consider
+adding it.
+
+## How can I set a background image/customize my channel? ##
+
+CyTube channels are customizable with CSS.  Click on Channel Settings, then
+click the Edit drop down and click CSS.  Mozilla has an introductory tutorial
+about CSS
+[here](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started).
+If you're not concerned about other customizations and just want a background
+image, you can use the following CSS:
+
+```css
+body {
+    background-image: url(http://link-to-image);
+}
+```
+
+(replace `link-to-image` with the full URL of the background image)
+
+## Why does the video show "Video format or MIME type not supported"? ##
+
+This error message means the video codec being embedded is not able to be played
+by your browser.  For best codec support, try loading the website with Firefox
+or Chrome.
+
+## Why don't chat and the video load when I join a channel? ##
+
+If you don't see a green box in chat with the text "Connected", then your
+websocket connection could not be established.  This is often caused by
+antivirus or firewall software on your computer that detects the websocket
+connection as a false positive and blocks it.
+
+Try disabling your antivirus or firewall temporarily and connecting again.  If
+it works, then the antivirus or firewall is the problem.  You should check the
+manual or customer support for that specific software to figure out how to
+allow websocket connections without completely disabling the software.
