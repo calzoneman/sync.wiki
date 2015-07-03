@@ -18,6 +18,8 @@ Frequently Asked Questions
     supported"?](#why-does-the-video-show-video-format-or-mime-type-not-supported)
   - [Why don't chat and the video load when I join a
     channel?](#why-dont-chat-and-the-video-load-when-i-join-a-channel)
+  - [Why can't I enable subtitles on Google Drive
+    videos?](#why-cant-i-enable-subtitles-on-google-drive-videos)
 
 ### Don't see your question here? ###
 
@@ -157,3 +159,9 @@ Try disabling your antivirus or firewall temporarily and connecting again.  If
 it works, then the antivirus or firewall is the problem.  You should check the
 manual or customer support for that specific software to figure out how to
 allow websocket connections without completely disabling the software.
+
+## Why can't I enable subtitles on Google Drive videos? ##
+
+CyTube uses a custom player for Google Drive and Google+ videos that does not
+currently support subtitles.  If you need subtitles, you will have to hardsub
+them into the video itself before uploading.
