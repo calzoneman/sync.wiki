@@ -327,7 +327,7 @@ By default, channels come with a few default chat filters that can be used for f
 * Imgur - `http://imgur.com/a/(albumid)`
 * Hitbox - `http://www.hitbox.tv/(stream)`
 * Custom embed - Paste the `<iframe>` or `<object>` code in the Custom Embed box and click next or end.
-* Direct link video/audio files - Requires ffmpeg to be enabled on the server.  Supported file types are webm, mp4 (h264), ogg/theora, ogg/vorbis, mp3.
+* Direct link video/audio files - 'fi:http://link/to/file', requires ffmpeg to be enabled on the server.  Supported file types are webm, mp4 (h264), ogg/theora, ogg/vorbis, mp3.
 
 † Google Docs/Drive video is currently affected by a bug that causes videos longer than 1 hour to be unplayable (regardless of whether they are viewed on CyTube).  This issue is being monitored, but for now Google Docs videos must be 59 minutes or less in order to be played.
 
