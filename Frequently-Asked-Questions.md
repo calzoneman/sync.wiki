@@ -162,6 +162,7 @@ allow websocket connections without completely disabling the software.
 
 ## Why can't I enable subtitles on Google Drive videos? ##
 
-CyTube uses a custom player for Google Drive and Google+ videos that does not
-currently support subtitles.  If you need subtitles, you will have to hardsub
-them into the video itself before uploading.
+As of July 28th, 2015, it is now possible to use Google Drive subtitles on
+CyTube.  Please see
+[here](https://github.com/calzoneman/sync/blob/3.0/docs/google-drive-subtitles.md)
+for instructions on adding subtitles to your Google Drive videos.
