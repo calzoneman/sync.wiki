@@ -314,7 +314,7 @@ By default, channels come with a few default chat filters that can be used for f
   * `~~message~~` - ~~message~~
 
 ##  Supported Media Providers
-See [https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions#which-media-providers-are-supported](the FAQ).
+See the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions#which-media-providers-are-supported).
 
 ## Help / Support
 
