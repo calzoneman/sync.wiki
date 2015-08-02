@@ -160,7 +160,7 @@ it works, then the antivirus or firewall is the problem.  You should check the
 manual or customer support for that specific software to figure out how to
 allow websocket connections without completely disabling the software.
 
-## Why can't I enable subtitles on Google Drive videos? ##
+## How do I enable subtitles on Google Drive videos? ##
 
 As of July 28th, 2015, it is now possible to use Google Drive subtitles on
 CyTube.  Please see
