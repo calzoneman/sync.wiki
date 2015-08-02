@@ -314,25 +314,8 @@ By default, channels come with a few default chat filters that can be used for f
   * `~~message~~` - ~~message~~
 
 ##  Supported Media Providers
-* YouTube - `http://youtube.com/watch?v=(videoid)` or `http://youtube.com/playlist?list=(playlistid)`
-* Google Docs Video - `http://docs.google.com/file/d/(id)/edit` or `https://drive.google.com/open?id=(id)` †
-* Vimeo - `http://vimeo.com/(videoid)`††
-* Soundcloud - `http://soundcloud.com/(songname)`
-* Dailymotion - `http://dailymotion.com/video/(videoid)`
-* TwitchTV - `http://twitch.tv/(stream)`
-* Livestream - `http://livestream.com/(stream)`
-* UStream - `http://ustream.tv/(channel)`
-* RTMP Livestreams - `rtmp://(stream server)`
-* JWPlayer - `jw:(stream url)` - Supports many stream formats, including audio streams
-* Imgur - `http://imgur.com/a/(albumid)`
-* Hitbox - `http://www.hitbox.tv/(stream)`
-* Custom embed - Paste the `<iframe>` or `<object>` code in the Custom Embed box and click next or end.
-* Direct link video/audio files - `fi:http://link/to/file`, requires ffmpeg to be enabled on the server.  Supported file types are webm, mp4 (h264), ogg/theora, ogg/vorbis, mp3.
-
-† Google Docs/Drive video is currently affected by a bug that causes videos longer than 1 hour to be unplayable (regardless of whether they are viewed on CyTube).  This issue is being monitored, but for now Google Docs videos must be 59 minutes or less in order to be played.
-
-†† Vimeo blocked video embeds on cytu.be due to a large influx of copyright claims.  As a result, cytu.be uses a custom player for Vimeo content.
+See [https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions#which-media-providers-are-supported](the FAQ).
 
 ## Help / Support
 
-If you need help, feel free to join [irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube).  `calzoneman` and `nuclearace` are the people to look for.  If no one is around, you may email `cyzon@cytu.be` or `nuclearace@cytu.be`.
+If you need help, feel free to join [irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube).  calzoneman is the developer, nuclearace is a CyTube admin, and many other people in the channel can help with common questions.
