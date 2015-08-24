@@ -87,8 +87,8 @@ mysql -u root -p
 
 ```sql
 GRANT USAGE ON *.* TO cytube@localhost IDENTIFIED BY 'super_secure_password';
-GRANT ALL PRIVILEGES ON cytube.* TO cytube@localhost;
-CREATE DATABASE cytube;
+GRANT ALL PRIVILEGES ON cytube.* TO cytube3@localhost;
+CREATE DATABASE cytube3;
 QUIT;
 ```
 
