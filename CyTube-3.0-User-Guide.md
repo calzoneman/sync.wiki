@@ -1,5 +1,9 @@
 # CyTube 3.0 User Guide
 
+## ! ##
+
+This user guide is currently being rewritten in order to improve its accuracy and usefulness.  Before reading below, check whether the information you need is covered in the [new user guide](https://github.com/calzoneman/sync/blob/3.0/docs/index.md).
+
 ## Table of Contents
   1. [What's New](#wiki-whats-new)
   2. [Channel UI](#wiki-channel-ui)
