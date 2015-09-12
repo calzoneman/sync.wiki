@@ -18,7 +18,7 @@ Frequently Asked Questions
     supported"?](#why-does-the-video-show-video-format-or-mime-type-not-supported)
   - [Why don't chat and the video load when I join a
     channel?](#why-dont-chat-and-the-video-load-when-i-join-a-channel)
-  - [Why can't I enable subtitles on Google Drive
+  - [How do I enable subtitles on Google Drive
     videos?](#why-cant-i-enable-subtitles-on-google-drive-videos)
 
 ### Don't see your question here? ###
