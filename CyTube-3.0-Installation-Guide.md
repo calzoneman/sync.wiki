@@ -37,13 +37,15 @@ Please make sure that during the installation of MySQL, you choose a secure pass
 
 ## node.js
 
-Retrieve the latest source tarball from http://nodejs.org/.  At the time of writing, this is `node-v0.10.26.tar.gz`.
+CyTube currently works with nodejs v0.10 and v0.12.  **It does not work with the newest release (4.0)**.  I am working on updating the dependencies to support 4.0, but at this time I don't have an ETA.
 
-**WARNING:** Do **not** install the node package in Debian's repository.  It is horrendously out of date and will not work.  The Arch package `nodejs` in [community] is kept up to date.
+For best results on Debian/Ubuntu, you should add one of the nodesource repositories: [0.10](https://deb.nodesource.com/setup_0.10) or [0.12](https://deb.nodesource.com/setup_0.12).  Download the setup script, run it as sudo/root, then run `sudo apt-get install nodejs`.
+
+You can also find the source files for old releases [here](https://nodejs.org/en/download/releases/) and compile node.js yourself:
 
 ```sh
-tar xf node-v0.10.26.tar.gz
-cd node-v0.10.26
+tar xf node-v0.10.40.tar.gz
+cd node-v0.10.40
 ./configure
 make
 sudo make install
@@ -93,6 +95,8 @@ QUIT;
 ```
 
 ## Configuration File
+
+**NOTE: The configuration file is somewhat confusing and messy.  This is a known issue that I'm planning to work on.**
 
 First, copy the template:
 
