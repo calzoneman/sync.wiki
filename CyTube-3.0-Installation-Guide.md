@@ -140,7 +140,7 @@ nohup, screen, and tmux are all available as packages on major distributions.  I
 
 ## Git updates
 
-CyTube is actively developed and updates frequently to fix bugs and add new features.  Git provides a convenient way for you to keep up with these updates.  `cd` to the directory containing CyTube, and execute `git pull` to retrieve the latest code.  If you have made modifications to any files, you may encounter a merge conflict.  After pulling, restart the server for changes to take effect.
+CyTube is actively developed and updates frequently to fix bugs and add new features.  Git provides a convenient way for you to keep up with these updates.  `cd` to the directory containing CyTube, and execute `git pull` to retrieve the latest code.  As of September 2015, you must also run `npm install`, `npm run postinstall`, or `npm run build-server` to build the changes from `src/` to `lib/`.  After this, restart the server for the changes to take effect.
 
 ## Backups
 
