@@ -37,9 +37,9 @@ Please make sure that during the installation of MySQL, you choose a secure pass
 
 ## node.js
 
-CyTube currently works with nodejs v0.10 and v0.12.  **It does not work with the newest release (4.0)**.  I am working on updating the dependencies to support 4.0, but at this time I don't have an ETA.
+CyTube currently works with nodejs v0.10, v0.12, and (as of 2015-09-23) v4.1.0.=
 
-For best results on Debian/Ubuntu, you should add one of the nodesource repositories: [0.10](https://deb.nodesource.com/setup_0.10) or [0.12](https://deb.nodesource.com/setup_0.12).  Download the setup script, run it as sudo/root, then run `sudo apt-get install nodejs`.
+For best results on Debian/Ubuntu, you should add one of the nodesource repositories: [0.10](https://deb.nodesource.com/setup_0.10), [0.12](https://deb.nodesource.com/setup_0.12), or [4.x](https://deb.nodesource.com/setup_4.x).  Download the setup script, run it as sudo/root, then run `sudo apt-get install nodejs`.  For more information about installing nodejs via a package manager, see https://nodejs.org/en/download/package-manager/.
 
 You can also find the source files for old releases [here](https://nodejs.org/en/download/releases/) and compile node.js yourself:
 
