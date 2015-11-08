@@ -156,7 +156,6 @@ respawn limit 2 60
 chdir /home/ubuntu/sync
 
 script
-  pwd
   exec /home/ubuntu/sync/run.sh
 end script
 
