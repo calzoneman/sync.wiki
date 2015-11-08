@@ -133,8 +133,42 @@ There are a few options for keeping the server running after you close your SSH 
   * `nohup node index.js &`
   * screen
   * tmux
+  * [upstart](http://upstart.ubuntu.com/)
 
-nohup, screen, and tmux are all available as packages on major distributions.  I have also provided a simple `run.sh` script that will automatically restart the server if it crashes.  On my server, I launch it as `screen ./run.sh`.
+nohup, screen, and tmux are all available as packages on major distributions.  upstart is available on Ubuntu 6.10 and later.  I have also provided a simple `run.sh` script that will automatically restart the server if it crashes.  On my server, I launch it as `screen ./run.sh`.
+
+### Upstart Example
+
+First, create the configuration file.  The example below assumes you've cloned the repo to `/home/ubuntu/sync`.  Change this directory as necessary.
+
+```bash
+cat > /etc/init/cytube.conf << EOF
+description "CyTube"
+
+start on (filesystem and net-device-up)
+stop on runlevel [!2345]
+
+setuid ubuntu
+
+respawn
+respawn limit 2 60
+
+chdir /home/ubuntu/sync
+
+script
+  pwd
+  exec /home/ubuntu/sync/run.sh
+end script
+
+emits CyTube-running 
+EOF
+```
+
+Next, start the service using upstart:
+
+```bash
+sudo service cytube start
+```
 
 # Maintenance
 
