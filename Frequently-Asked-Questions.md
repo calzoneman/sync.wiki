@@ -8,7 +8,7 @@ Frequently Asked Questions
     format?](#for-direct-links-why-cant-i-add-mkv-avi-or-some-other-video-format)
   - [Why can't I add a direct link from
     Putlocker?](#why-cant-i-add-a-direct-link-from-putlocker)
-  - [Why can't I pause or seek the video?](#why-cant-i-pause-or-seek-the-video)
+  - [How do I pause or seek the video?](#how-do-i-pause-or-seek-the-video)
   - [Why does every video come up as
     "youtube.com/devicesupport"?](#why-does-every-video-come-up-as-youtubecomdevicesupport)
   - [Can you add a new media provider?](#can-you-add-a-new-media-provider)
@@ -104,7 +104,7 @@ Some websites, such as Putlocker, restrict access to the video link to your
 specific IP address.  These links cannot be added to CyTube, since CyTube is not
 able to access them.
 
-## Why can't I pause or seek the video? ##
+## How do I pause or seek the video? ##
 
 CyTube controls the video playback with a timer on the server in order to
 provide smooth playback and prevent accidental clicks by channel moderators
