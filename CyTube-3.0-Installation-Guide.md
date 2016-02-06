@@ -30,7 +30,7 @@ apt-get install build-essential git python mysql-server
 ### CentOS
 ```sh
 yum update
-yum install git openssl-devel gcc-c++ mysql-server mysql mysql-devel mysql-livs
+yum install git openssl-devel gcc-c++ mysql-server mysql mysql-devel mysql-libs
 ```
 
 Please make sure that during the installation of MySQL, you choose a secure password for the root user.
