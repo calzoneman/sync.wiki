@@ -11,13 +11,15 @@ This guide will walk you through installing and configuring CyTube on a Linux se
 
 # Requirements
 
+The officially supported platform for hosting a CyTube server is Linux.  I recommend Debian 8 "Jessie", but Debian 7 "Wheezy" or newer versions of Ubuntu (14.04 LTS or newer) work as well.  People have also run CyTube on Mac OS X, FreeBSD, and Solaris, although I don't test on these platforms so I cannot guarantee it will work.  **Windows is explicitly not supported.**
+
 CyTube is relatively lightweight in terms of CPU, memory, and bandwidth usage.  However, due to the software used, it will not run on shared webhosting; it requires a VPS or dedicated server.  I recommend at least 256MB RAM for a small server (this is for both CyTube and MySQL RAM usage).  People have gotten by with less, but having sufficient RAM for MySQL to hold the database in memory will improve performance.
 
 Also note that with the latest 3.0 revision, MySQL must be at least 5.5.3 to accommodate the use of the utf8mb4 character encoding. Some linux distros only have MySQL 5.1 available in the stock repos(CentOS 6 for example).
 
 CyTube has a standalone webserver, so it is not necessary to use Apache or another webserver to serve content.  You may use a 3rd party webserver in reverse proxy mode if you wish. [cytu.be](http://cytu.be) runs nginx, which proxies back good requests to CyTube (and takes care of blocking bad requests and rate limiting before requests even reach CyTube).  Configuring a reverse proxy is outside the scope of this guide.
 
-For the purposes of this guide, I will assume you are installing on Linux.  I have tested CyTube on Arch, Debian, Ubuntu, and CentOS, on actual hardware, OpenVZ virtualization, and KVM virtualization.  It should work on BSD but I don't have access to a BSD machine to write out installation instructions.  You will need root access to install the required software.
+For installation purposes I will assume you have full root access to the server, whether it be a virtual server or physical hardware.  I do not support installing CyTube on shared hosting platforms such as OpenShift or Heroku.
 
 # Installation of prerequisites
 ## Dependencies
@@ -37,21 +39,7 @@ Please make sure that during the installation of MySQL, you choose a secure pass
 
 ## node.js
 
-CyTube currently works with nodejs v0.10, v0.12, and (as of 2015-09-23) v4.1.0
-
-For best results on Debian/Ubuntu, you should add one of the nodesource repositories: [0.10](https://deb.nodesource.com/setup_0.10), [0.12](https://deb.nodesource.com/setup_0.12), or [4.x](https://deb.nodesource.com/setup_4.x).  Download the setup script, run it as sudo/root, then run `sudo apt-get install nodejs`.  For more information about installing nodejs via a package manager, see https://nodejs.org/en/download/package-manager/.
-
-You can also find the source files for old releases [here](https://nodejs.org/en/download/releases/) and compile node.js yourself:
-
-```sh
-tar xf node-v0.10.40.tar.gz
-cd node-v0.10.40
-./configure
-make
-sudo make install
-```
-
-If your processor has multiple cores, you can speed up compilation by passing the `-j(#cores)` flag to the `make` step, for example on a quad core `make -j4`.
+For best results, use node.js 4.x (LTS) or 5.x (stable).  v0.12.x should still work, and v0.10.x may work, but I don't test these platforms any longer.  Most Debian and Red Hat based distributions do **not** include a reasonably up to date version of node.js, so I recommend following the instructions on https://nodejs.org/en/download/package-manager/ to install it from the third-party nodesource repo.
 
 # Installation of CyTube 3.0
 
