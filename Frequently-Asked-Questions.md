@@ -73,7 +73,6 @@ with common problems and questions.
       need to upload it to a suitable host.  Unless you are running your own
       webserver (most public file hosting sites will not work), you are better
       off using one of the other video providers listed above.
-    * One user has recommended https://copy.com for uploading video files.
   - MP3 and Ogg/Vorbis audio files can be added as a direct link to the audio
     file.†
   - `<iframe>` embeds from other websites can be embedded, however **these
