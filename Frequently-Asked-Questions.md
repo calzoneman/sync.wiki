@@ -43,6 +43,7 @@ with common problems and questions.
       `https://youtu.be/(video id)`
     * Playlist: `https://www.youtube.com/playlist?list=(playlist id)`
   - Vimeo
+  - Vid.me
   - Dailymotion
   - Google Drive: `https://docs.google.com/file/d/(doc id)/edit` or
     `https://drive.google.com/open?id=(doc id)`
