@@ -106,7 +106,7 @@ Congratulations, your CyTube server is now configured!  You can launch it with `
 Once you have registered your first account, you can use the following commands to assign yourself site admin rights:
 
 ```sh
-mysql -u cytube -p
+mysql -u cytube3 -p
 # ENTER PASSWORD
 ```
 
