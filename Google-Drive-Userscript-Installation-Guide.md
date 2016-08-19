@@ -22,16 +22,10 @@ In order to run userscripts on Chrome you will need to install a userscript host
 ***
 
 # Firefox
-In order to run userscripts on Firefox you will need to install a userscript host browser extension called [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/). Installing it will require a browser restart. Once you've installed it opening the [userscript link](https://cytu.be/js/cytube-google-drive.user.js) should open up an installation dialogue. You may click "Show Script Source" to review the source code of the script before installation if you wish, or just click install. You may now return to CyTube and view Google Drive content without issue.
 
-1. Open the [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) page on Mozilla Add-ons  
-   ![Greasemonkey Extension](http://i.imgur.com/2WMFk1b.png)
-2. Install it.  
-   ![Confirming Greasemonkey](http://i.imgur.com/iHZ6qrK.png)
-3. Restart the browser.  
-   ![Restart browser prompt](http://i.imgur.com/L1YjFks.png)
-4. Install the [userscript](https://cytu.be/js/cytube-google-drive.user.js).  
-   ![Installing the userscript](http://i.imgur.com/X5NARBh.png)
+For Firefox, you can install the Tampermonkey addon from [here](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/).  Then you can follow the same steps as for Chrome to install the userscript.
+
+Greasemonkey compatibility is still being debugged.
 
 ***
 
