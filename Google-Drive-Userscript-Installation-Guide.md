@@ -4,6 +4,7 @@ This guide will walk you through installing the userscript necessary for playing
   1. [Purpose](#wiki-purpose)
   2. [Chrome](#wiki-chrome)
   3. [Firefox](#wiki-firefox)
+  4. [Other browsers](#wiki-other-browsers)
 
 # Purpose
 Google has changed the way their Docs/Drive service functions repeatedly in the past, which has lead to feature outages roughly twice a year on CyTube. Rather than constantly trying to hack around their changes, some of which are precisely aimed at preventing sites like CyTube using their service, we have decided to deploy a solution that lets the client retrieve the necessary metadata themselves. This can not be done from the code on the site because of a security feature of web browsers called _same-origin policy_, or more commonly known as [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS), which requires resources fetched from offsite locations come with certain authorization headers which Google does not provide. In order to bypass this restriction we need to deploy a userscript, which operates in a more privileged context than scripts running from within sites and can bypass CORS.
@@ -31,3 +32,8 @@ In order to run userscripts on Firefox you will need to install a userscript hos
    ![Restart browser prompt](http://i.imgur.com/L1YjFks.png)
 4. Install the [userscript](https://cytu.be/js/cytube-google-drive.user.js).  
    ![Installing the userscript](http://i.imgur.com/X5NARBh.png)
+
+***
+
+# Other browsers
+Other browsers should work much the same way, install a userscript host extension/plugin and then installing the userscript into it. [Tampermonkey](http://tampermonkey.net/) supports most browsers.
