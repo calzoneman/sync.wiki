@@ -1,4 +1,4 @@
-This guide will walk you through installing the userscript necessary for playing media hosted by Google Drive on newer CyTube installations. If you already know what a usercript is, get it [here](https://cytu.be/js/cytube-google-drive.user.js).
+This guide will walk you through installing the userscript necessary for playing media hosted by Google Drive on newer CyTube installations. If you already know what a usercript is, get it [here](https://cytu.be/js/cytube-google-drive.user.js?v=1.1).
 
 # Table of Contents
   1. [Purpose](#wiki-purpose)
@@ -25,7 +25,7 @@ In order to run userscripts on Chrome you will need to install a userscript host
 
 For Firefox, you can install the Tampermonkey addon from [here](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/).  Then you can follow the same steps as for Chrome to install the userscript.
 
-Greasemonkey compatibility is still being debugged.
+The script is also compatible with Greasemonkey.
 
 ***
 
