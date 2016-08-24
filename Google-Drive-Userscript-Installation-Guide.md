@@ -7,7 +7,19 @@ This guide will walk you through installing the userscript necessary for playing
   4. [Other browsers](#wiki-other-browsers)
 
 # Purpose
-Google has changed the way their Docs/Drive service functions repeatedly in the past, which has lead to feature outages roughly twice a year on CyTube. Rather than constantly trying to hack around their changes, some of which are precisely aimed at preventing sites like CyTube using their service, we have decided to deploy a solution that lets the client retrieve the necessary metadata themselves. This can not be done from the code on the site because of a security feature of web browsers called _same-origin policy_, or more commonly known as [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS), which requires resources fetched from offsite locations come with certain authorization headers which Google does not provide. In order to bypass this restriction we need to deploy a userscript, which operates in a more privileged context than scripts running from within sites and can bypass CORS.
+Since Google Drive support was launched in early 2014, it has broken at least
+4-5 times, requiring increasing effort to get it working again and disrupting
+many channels.  This is because there is no official API for it like there is
+for YouTube videos, which means support for it relies on undocumented tricks.
+In August 2016, the decision was made to phase out the native support for
+Google Drive and instead require users to install a userscript, which allows
+to bypass certain browser restrictions and make the code easier, simpler,
+and less prone to failure (it could still break due to future Google Drive
+changes, but is less likely to be difficult to fix).  The userscript is a
+short script that you can install using a browser extension such as
+Greasemonkey or Tampermonkey that runs on the page and provides additional
+functionality needed to play Google Drive videos.
+
 
 # Chrome
 In order to run userscripts on Chrome you will need to install a userscript host browser extension called [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). Once you've installed it opening the [userscript link](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) should turn the tab into an installation dialogue. Here you may review the source code of the userscript. Once you are satisfied it only does what we said it does, click the install button. You may now return to CyTube and view Google Drive content without issue.
