@@ -15,6 +15,8 @@ The officially supported platform for hosting a CyTube server is Linux.  I recom
 
 CyTube is relatively lightweight in terms of CPU, memory, and bandwidth usage.  However, due to the software used, it will not run on shared webhosting; it requires a VPS or dedicated server.  I recommend at least 256MB RAM for a small server (this is for both CyTube and MySQL RAM usage).  People have gotten by with less, but having sufficient RAM for MySQL to hold the database in memory will improve performance.
 
+**NOTE:** while CyTube itself does not use much memory, `npm` will happily eat up gigabytes installing the dependencies.  You may need to use alternative installers, or temporarily increase the memory for installation if using a virtual machine.
+
 Also note that with the latest 3.0 revision, MySQL must be at least 5.5.3 to accommodate the use of the utf8mb4 character encoding. Some linux distros only have MySQL 5.1 available in the stock repos(CentOS 6 for example).
 
 CyTube has a standalone webserver, so it is not necessary to use Apache or another webserver to serve content.  You may use a 3rd party webserver in reverse proxy mode if you wish. [cytu.be](http://cytu.be) runs nginx, which proxies back good requests to CyTube (and takes care of blocking bad requests and rate limiting before requests even reach CyTube).  Configuring a reverse proxy is outside the scope of this guide.
@@ -63,6 +65,18 @@ You can optionally specify a folder name after the repository URL to rename the 
 cd sync
 npm install
 ```
+
+### npm performance
+
+CyTube has a lot of dependencies, and some of them bring in very large dependency trees (for example, `babel`).  For this reason, `npm install` may attempt to consume several gigabytes of RAM and fail when running out of memory, which leads to errors due to an incomplete installation.  On systems with a small amount of RAM, you can try using an alternative installer like [`pnpm`](https://github.com/rstacruz/pnpm):
+
+```
+sudo npm install -g pnpm node-gyp
+rm -rf node_modules
+pnpm install
+```
+
+If this does not work, you can try using my janky little script that installs modules one at a time: https://gist.github.com/calzoneman/73929b0215cc5332367b9283fdf18aec
 
 # Configuration
 
