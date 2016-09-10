@@ -1,4 +1,4 @@
-This guide will walk you through installing the userscript necessary for playing media hosted by Google Drive on newer CyTube installations. If you already know what a usercript is, get it [here](https://cytu.be/js/cytube-google-drive.user.js?v=1.1).
+This guide will walk you through installing the userscript necessary for playing media hosted by Google Drive on newer CyTube installations. If you already know what a usercript is, get it [here](https://cytu.be/js/cytube-google-drive.user.js?v=1.1.1).
 
 # Table of Contents
   1. [Purpose](#wiki-purpose)
