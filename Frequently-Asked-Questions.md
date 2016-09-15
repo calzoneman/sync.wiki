@@ -44,7 +44,7 @@ with common problems and questions.
     * Playlist: `https://www.youtube.com/playlist?list=(playlist id)`
   - Vimeo
   - Vid.me
-  - Streamable.cmo
+  - Streamable.com
   - Dailymotion
   - Google Drive: `https://docs.google.com/file/d/(doc id)/edit` or
     `https://drive.google.com/open?id=(doc id)`
