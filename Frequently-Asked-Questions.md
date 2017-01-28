@@ -51,9 +51,6 @@ with common problems and questions.
     * As of 14 September 2015, Google has made a breaking change and Google Drive videos on CyTube use a hacky flash player solution that may or may not work for you.
     * Find the video in your drive, right click it, click "Share...", then click
       "Get shareable link".
-  - Google+: `https://plus.google.com/photos/(user id)/albums/(album id)/(photo
-    id)`
-    * Post the video on Google+, then right click the preview and copy the link.
 
 **Audio Providers**
 
