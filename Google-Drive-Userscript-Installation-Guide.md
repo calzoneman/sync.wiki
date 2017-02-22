@@ -1,4 +1,4 @@
-This guide will walk you through installing the userscript necessary for playing media hosted by Google Drive on newer CyTube installations. If you already know what a usercript is, get it [here](https://cytu.be/js/cytube-google-drive.user.js?v=1.1.1).
+This guide will walk you through installing the userscript necessary for playing media hosted by Google Drive on newer CyTube installations. If you already know what a userscript is, get it [here](https://cytu.be/js/cytube-google-drive.user.js?v=1.1.1).
 
 # Table of Contents
   1. [Purpose](#wiki-purpose)
@@ -20,9 +20,13 @@ short script that you can install using a browser extension such as
 Greasemonkey or Tampermonkey that runs on the page and provides additional
 functionality needed to play Google Drive videos.
 
+# Third-party cookies
+In either a Firefox or Chrome installation of the userscript, it's important that your browser is not blocking third-party cookies.
+In Chrome, that's found in Settings > Advanced Settings > Privacy: Content Settings, and should look like this:
+(https://cloud.githubusercontent.com/assets/385672/20418600/24939f32-ad04-11e6-9de7-984a18c818e2.png)
 
 # Chrome
-In order to run userscripts on Chrome you will need to install a userscript host browser extension called [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). Once you've installed it opening the [userscript link](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) should turn the tab into an installation dialogue. Here you may review the source code of the userscript. Once you are satisfied it only does what we said it does, click the install button. You may now return to CyTube and view Google Drive content without issue.
+In order to run userscripts on Chrome you will need to install a userscript host browser extension called [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). Once you've installed it opening the [userscript link](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) should turn the tab into an installation dialogue. Here you may review the source code of the userscript. Once you are satisfied it only does what we said it does, click the install button. 
 
 1. Open the [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) page on the Chrome web store.  
    ![Tampermonkey Extension](http://i.imgur.com/sgQfsAw.png)
