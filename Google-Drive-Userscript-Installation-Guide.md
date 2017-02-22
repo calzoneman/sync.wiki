@@ -27,7 +27,7 @@ In both the Chrome and the Firefox installations of the userscript, it's importa
 
 ![](http://i.imgur.com/LCUiEVd.png)
 
-In Firefox, the setting is found in Options > Privacy: History, or by typing "about:preferences#privacy" in the omnibox. It's shown only if you have Firefox use custom settings for the history. The "Accept cookies from sites" checkbox should be checked and "Accept Third-party cookies" should be set to "Always" or "From visited", or an exception should be made for cytu.be by clicking on the "Exceptions..." button.
+In Firefox, the setting is found in Options > Privacy: History, or by typing "about:preferences#privacy" into the omnibox. It's shown only if you have Firefox use custom settings for the history. The "Accept cookies from sites" checkbox should be checked and "Accept third-party cookies" should be set to "Always" or "From visited", or an exception should be made for cytu.be by clicking on the "Exceptions..." button.
 
 ![](http://i.imgur.com/RQtbCnX.png)
 
