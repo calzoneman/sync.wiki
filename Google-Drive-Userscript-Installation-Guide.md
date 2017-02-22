@@ -10,7 +10,7 @@ This userscript will work only if you connect to CyTube from cytu.be or www.cytu
   5. [Other browsers](#wiki-other-browsers)
 
 # Purpose
-Since Google Drive support was launched in early 2014 it, has broken at least
+Since Google Drive support was launched in early 2014, it has broken at least
 4-5 times. Each time it had required increasing effort to get it working again and disrupted
 many channels.  This is because there is no official API for it like there is
 for YouTube videos, which means support for it relies on undocumented tricks.
