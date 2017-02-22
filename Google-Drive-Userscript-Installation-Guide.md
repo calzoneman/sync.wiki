@@ -22,13 +22,13 @@ Greasemonkey or Tampermonkey that runs on the page and provides additional
 functionality needed to play Google Drive videos.
 
 # Third-party cookies
-In both the Chrome and Firefox installations of the userscript, it's important that your browser is not blocking third-party cookies. In Chrome, that setting is found in Settings: show advanced settings... > Privacy: Content settings... > Cookies, and should look like this:
+In both the Chrome and Firefox installations of the userscript, it's important that your browser is not blocking third-party cookies. In Chrome, that setting is found in Settings: Show advanced settings... > Privacy: Content settings... > Cookies. Either the checkbox for "Block third-party cookies and site data" should be unchecked, or an exception for cytu.be should be made by clicking on the "Manage exceptions..." button.
 
 ![](http://i.imgur.com/LCUiEVd.png)
 
-In Firefox, it's found in Options > Privacy: History, but it's shown only if you have custom settings selected for the history, and should look like this:
+In Firefox, it's found in Options > Privacy: History, but it's shown only if you have Firefox use custom settings for the history. The "Accept cookies from sites" checkbox should be checked and "Accept Third-party cookies" should be set to "Always" or "From visited", or an exception should be made for cytu.be by clicking on the "Exceptions..." button.
 
-![](http://i.imgur.com/fWZq5b8.png)
+![](http://i.imgur.com/RQtbCnX.png)
 
 # Chrome
 In order to run userscripts on Chrome you will need to install a userscript host browser extension called [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). Once you've installed it opening the [userscript link](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) should turn the tab into an installation dialogue. Here you may review the source code of the userscript. Once you are satisfied it only does what we said it does, click the install button. 
