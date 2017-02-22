@@ -22,11 +22,11 @@ Greasemonkey or Tampermonkey that runs on the page and provides additional
 functionality needed to play Google Drive videos.
 
 # Third-party cookies
-In both the Chrome and Firefox installations of the userscript, it's important that your browser is not blocking third-party cookies. In Chrome, that setting is found in Settings > show advanced settings... > Privacy: Content Settings, and should look like this:
+In both the Chrome and Firefox installations of the userscript, it's important that your browser is not blocking third-party cookies. In Chrome, that setting is found in Settings: show advanced settings... > Privacy: Content settings... > Cookies, and should look like this:
 
 ![](http://i.imgur.com/LCUiEVd.png)
 
-In Firefox, it's found in Options > Privacy > History, but it's shown only if you have custom settings selected for the history, and should look like this:
+In Firefox, it's found in Options > Privacy: History, but it's shown only if you have custom settings selected for the history, and should look like this:
 
 ![](http://i.imgur.com/fWZq5b8.png)
 
