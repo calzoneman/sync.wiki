@@ -22,7 +22,7 @@ functionality needed to play Google Drive videos.
 
 # Third-party cookies
 In either a Firefox or Chrome installation of the userscript, it's important that your browser is not blocking third-party cookies.
-In Chrome, that's found in Settings > Advanced Settings > Privacy: Content Settings, and should look like this:
+In Chrome, that's found in Settings > Advanced Settings > Privacy: Content Settings, and should look like [this]
 (https://cloud.githubusercontent.com/assets/385672/20418600/24939f32-ad04-11e6-9de7-984a18c818e2.png)
 
 # Chrome
