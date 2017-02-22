@@ -10,18 +10,17 @@ This userscript will work only if you connect to CyTube from cytu.be or www.cytu
   5. [Other browsers](#wiki-other-browsers)
 
 # Purpose
-Since Google Drive support was launched in early 2014, it has broken at least
-4-5 times, requiring increasing effort to get it working again and disrupting
+Since Google Drive support was launched in early 2014 it has broken at least
+4-5 times. Each time it had required increasing effort to get it working again and disrupted
 many channels.  This is because there is no official API for it like there is
 for YouTube videos, which means support for it relies on undocumented tricks.
 In August 2016, the decision was made to phase out the native support for
-Google Drive and instead require users to install a userscript, which allows
-to bypass certain browser restrictions and make the code easier, simpler,
-and less prone to failure (it could still break due to future Google Drive
-changes, but is less likely to be difficult to fix).  The userscript is a
-short script that you can install using a browser extension such as
-Greasemonkey or Tampermonkey that runs on the page and provides additional
-functionality needed to play Google Drive videos.
+Google Drive and instead require users to install a userscript, which
+bypasses certain browser restrictions and makes the code easier to repair, simpler,
+and less prone to failure. (It could still break due to future Google Drive
+changes, but it will now be potentially easier to fix.) The userscript is a short script 
+that you can install using a browser extension such as Tampermonkey or Greasemonkey
+that runs on the page and provides additional functionality needed to play Google Drive videos.
 
 # Third-party cookies
 In both the Chrome and the Firefox installations of the userscript, it's important that your browser does not block third-party cookies. In Chrome, that setting is found in Settings: Show advanced settings... > Privacy: Content settings... > Cookies, or from typing "chrome://settings/content" into the omnibox. Either the checkbox for "Block third-party cookies and site data" should be unchecked, or an exception for cytu.be should be made by clicking on the "Manage exceptions..." button.
