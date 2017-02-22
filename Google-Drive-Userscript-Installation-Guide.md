@@ -22,9 +22,8 @@ functionality needed to play Google Drive videos.
 
 # Third-party cookies
 In either a Firefox or Chrome installation of the userscript, it's important that your browser is not blocking third-party cookies.
-In Chrome, that's found in Settings > Advanced Settings > Privacy: Content Settings, and should look like [this]
-(https://cloud.githubusercontent.com/assets/385672/20418600/24939f32-ad04-11e6-9de7-984a18c818e2.png)
-
+In Chrome, that's found in Settings > Advanced Settings > Privacy: Content Settings, and should look like
+![this.](https://cloud.githubusercontent.com/assets/385672/20418600/24939f32-ad04-11e6-9de7-984a18c818e2.png)
 # Chrome
 In order to run userscripts on Chrome you will need to install a userscript host browser extension called [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). Once you've installed it opening the [userscript link](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) should turn the tab into an installation dialogue. Here you may review the source code of the userscript. Once you are satisfied it only does what we said it does, click the install button. 
 
