@@ -22,11 +22,11 @@ Greasemonkey or Tampermonkey that runs on the page and provides additional
 functionality needed to play Google Drive videos.
 
 # Third-party cookies
-In both the Chrome and Firefox installations of the userscript, it's important that your browser is not blocking third-party cookies. In Chrome, that setting is found in Settings: Show advanced settings... > Privacy: Content settings... > Cookies. Either the checkbox for "Block third-party cookies and site data" should be unchecked, or an exception for cytu.be should be made by clicking on the "Manage exceptions..." button.
+In both the Chrome and Firefox installations of the userscript, it's important that your browser is not blocking third-party cookies. In Chrome, that setting is found in Settings: Show advanced settings... > Privacy: Content settings... > Cookies, or from typing "chrome://settings/content" into the omnibox. Either the checkbox for "Block third-party cookies and site data" should be unchecked, or an exception for cytu.be should be made by clicking on the "Manage exceptions..." button.
 
 ![](http://i.imgur.com/LCUiEVd.png)
 
-In Firefox, it's found in Options > Privacy: History, but it's shown only if you have Firefox use custom settings for the history. The "Accept cookies from sites" checkbox should be checked and "Accept Third-party cookies" should be set to "Always" or "From visited", or an exception should be made for cytu.be by clicking on the "Exceptions..." button.
+In Firefox, it's found in Options > Privacy: History, or from typing "about:preferences#privacy" in the omnibox. It's shown only if you have Firefox use custom settings for the history. The "Accept cookies from sites" checkbox should be checked and "Accept Third-party cookies" should be set to "Always" or "From visited", or an exception should be made for cytu.be by clicking on the "Exceptions..." button.
 
 ![](http://i.imgur.com/RQtbCnX.png)
 
