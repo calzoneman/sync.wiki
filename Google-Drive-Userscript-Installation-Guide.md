@@ -2,9 +2,10 @@ This guide will walk you through installing the userscript necessary for playing
 
 # Table of Contents
   1. [Purpose](#wiki-purpose)
-  2. [Chrome](#wiki-chrome)
-  3. [Firefox](#wiki-firefox)
-  4. [Other browsers](#wiki-other-browsers)
+  2. [Third-party cookies] (#wiki-Third-party cookies)
+  3. [Chrome](#wiki-chrome)
+  4. [Firefox](#wiki-firefox)
+  5. [Other browsers](#wiki-other-browsers)
 
 # Purpose
 Since Google Drive support was launched in early 2014, it has broken at least
