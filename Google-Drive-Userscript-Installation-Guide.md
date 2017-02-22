@@ -10,7 +10,7 @@ This userscript will work only if you connect to CyTube from cytu.be or www.cytu
   5. [Other browsers](#wiki-other-browsers)
 
 # Purpose
-Since Google Drive support was launched in early 2014 it has broken at least
+Since Google Drive support was launched in early 2014 it, has broken at least
 4-5 times. Each time it had required increasing effort to get it working again and disrupted
 many channels.  This is because there is no official API for it like there is
 for YouTube videos, which means support for it relies on undocumented tricks.
@@ -19,7 +19,7 @@ Google Drive and instead require users to install a userscript, which
 bypasses certain browser restrictions and makes the code easier to repair, simpler,
 and less prone to failure. (It could still break due to future Google Drive
 changes, but it will now be potentially easier to fix.) The userscript is a short script 
-that you can install using a browser extension such as Tampermonkey or Greasemonkey
+that you can install using a browser extension, such as Tampermonkey or Greasemonkey,
 that runs on the page and provides additional functionality needed to play Google Drive videos.
 
 # Third-party cookies
