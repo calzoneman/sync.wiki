@@ -22,7 +22,7 @@ In August 2016, the decision was made to phase out the native support for
 Google Drive and instead require users to install a userscript. The userscript
 circumvents certain browser restrictions and makes the code easier to repair, simpler to write,
 and less prone to failure. (It could still break due to future Google Drive
-changes, but it will now be potentially easier to fix.) This short script is installed in a browser host extension, such as Tampermonkey or Greasemonkey. It runs on a CyTube page and provides additional functionality needed to play Google Drive videos.
+changes, but it will now be potentially easier to fix.) This short script is installed in a browser host extension, such as [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) or [Greasemonkey](https://addons.mozilla.org/en-Us/firefox/addon/greasemonkey/). It runs on a CyTube page and provides additional functionality needed to play Google Drive videos.
  
 ***
 # Chrome
@@ -38,9 +38,9 @@ In order to run userscripts on Chrome you will need to install a userscript host
 ***
 # Firefox
 
-For Firefox, you can install the Tampermonkey addon from [here](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/), then follow the same steps as for Chrome to install the userscript.
+For Firefox, you can install the Tampermonkey addon from [here](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/), then follow the same steps as for Chrome to install the [CyTube Google Drive userscript] (https://cytu.be/js/cytube-google-drive.user.js?v=1.1).
 
-The script is also compatible with Greasemonkey.
+The script is also compatible with [Greasemonkey](https://addons.mozilla.org/en-Us/firefox/addon/greasemonkey/).
 
 ***
 # Third-party cookies
@@ -60,4 +60,6 @@ Other extensions such as AdBlock and Privacy Badger may also block the necessary
 
 ***
 # Other browsers
-Other browsers should work much the same way, install a userscript host extension/plugin and then installing the userscript into it. [Tampermonkey](http://tampermonkey.net/) supports most browsers.
+Other browsers should work much the same way: install a userscript host extension/plugin then install the [CyTube Google Drive userscript](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) into it.
+ [Tampermonkey](http://tampermonkey.net/) supports most browsers.
+***
