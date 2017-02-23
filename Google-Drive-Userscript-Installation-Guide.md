@@ -35,6 +35,8 @@ In order to run userscripts on Chrome you will need to install a userscript host
 3. Install the [CyTube Google Drive userscript](https://cytu.be/js/cytube-google-drive.user.js?v=1.1).  
    ![Installing the userscript](http://i.imgur.com/fssRiFO.png)
 
+You may now return to CyTube and resume viewing normally.
+
 ***
 # Firefox
 
