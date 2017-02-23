@@ -3,7 +3,6 @@ This guide will walk you through the installation of a userscript necessary to p
 This userscript will work only if you connect to CyTube from cytu.be or www.cytu.be. Alternate addresses are not supported by this script.
 
 ***
-
 # Table of Contents
   1. [Purpose](#wiki-purpose)
   2. [Chrome](#wiki-chrome)
@@ -13,7 +12,6 @@ This userscript will work only if you connect to CyTube from cytu.be or www.cytu
   6. [Other browsers](#wiki-other-browsers)
 
 ***
-
 # Purpose
 Since Google Drive support was launched in early 2014, it has broken at least
 4-5 times. Each time it required increased effort to repair, and disrupted the operation of
@@ -27,7 +25,6 @@ and less prone to failure. (It could still break due to future Google Drive
 changes, but it will now be potentially easier to fix.) This short script is installed in a browser host extension, such as Tampermonkey or Greasemonkey. It runs on a CyTube page and provides additional functionality needed to play Google Drive videos.
  
 ***
- 
 # Chrome
 In order to run userscripts on Chrome you will need to install a userscript host browser extension called [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). Once you've installed it, opening the [CyTube Google Drive userscript link](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) should turn the tab into an installation dialog. Here you may review the source code of the userscript. Once you are satisfied it only does what we said it does, click the install button. 
 
@@ -39,7 +36,6 @@ In order to run userscripts on Chrome you will need to install a userscript host
    ![Installing the userscript](http://i.imgur.com/fssRiFO.png)
 
 ***
-
 # Firefox
 
 For Firefox, you can install the Tampermonkey addon from [here](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/), then follow the same steps as for Chrome to install the userscript.
@@ -47,7 +43,6 @@ For Firefox, you can install the Tampermonkey addon from [here](https://addons.m
 The script is also compatible with Greasemonkey.
 
 ***
-
 # Third-party cookies
 In both the Chrome and the Firefox installations of the userscript, **it's important that your browser does not block third-party cookies**.
 
@@ -60,11 +55,9 @@ In Firefox, the third-party cookies setting is found in **Options > Privacy: His
 ![](http://i.imgur.com/RQtbCnX.png)
 
 ***
-
 # AdBlock and Privacy Badger
 Other extensions such as AdBlock and Privacy Badger may also block the necessary trackers for Google Drive playback on CyTube, even if third-party cookies are not being blocked. Disabling the AdBlock or Privacy Badger extensions while on the CyTube site should fix this problem.
 
 ***
-
 # Other browsers
 Other browsers should work much the same way, install a userscript host extension/plugin and then installing the userscript into it. [Tampermonkey](http://tampermonkey.net/) supports most browsers.
