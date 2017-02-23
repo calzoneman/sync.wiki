@@ -18,7 +18,7 @@ for YouTube videos, support for it relies on undocumented tricks.
 
 In August 2016, the decision was made to phase out the native support for
 Google Drive and instead require users to install a userscript. The userscript
-bypasses certain browser restrictions and makes the code easier to repair, simpler,
+circumvents certain browser restrictions and makes the code easier to repair, simpler to write,
 and less prone to failure. (It could still break due to future Google Drive
 changes, but it will now be potentially easier to fix.) This short script is installed in a browser host extension, such as Tampermonkey or Greasemonkey. It runs on a CyTube page and provides additional functionality needed to play Google Drive videos. 
  
