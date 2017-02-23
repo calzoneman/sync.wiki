@@ -31,7 +31,9 @@ In order to run userscripts on Chrome you will need to install a userscript host
    ![Confirming Tampermonkey](http://i.imgur.com/zA6zzKN.png)
 3. Install the [CyTube Google Drive userscript](https://cytu.be/js/cytube-google-drive.user.js?v=1.1).  
    ![Installing the userscript](http://i.imgur.com/fssRiFO.png)
+
 ***
+
 # Firefox
 
 For Firefox, you can install the Tampermonkey addon from [here](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/), then follow the same steps as for Chrome to install the userscript.
