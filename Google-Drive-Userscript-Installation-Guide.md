@@ -26,13 +26,12 @@ changes, but it will now be potentially easier to fix.) This short script is ins
  
 ***
 # Chrome
-In order to run userscripts on Chrome you will need to install a userscript host browser extension called [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). Once you've installed it, opening the [CyTube Google Drive userscript link](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) should turn the tab into an installation dialog. Here you may review the source code of the userscript. Once you are satisfied it only does what we said it does, click the install button. 
-
-1. Open the [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) page on the Chrome Web Store site.  
+ 
+1. In order to run userscripts on Chrome you will need to install a userscript host browser extension called [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo).  
    ![Tampermonkey Extension](http://i.imgur.com/sgQfsAw.png)
 2. Confirm the installation of the Tampermonkey extension in Chrome.  
    ![Confirming Tampermonkey](http://i.imgur.com/zA6zzKN.png)
-3. Install the [CyTube Google Drive userscript](https://cytu.be/js/cytube-google-drive.user.js?v=1.1).  
+3.  Once you've installed it, opening the [CyTube Google Drive userscript link](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) should turn the tab into an installation dialog. Here you may review the source code of the userscript. Once you are satisfied it only does what we said it does, click the install button. 
    ![Installing the userscript](http://i.imgur.com/fssRiFO.png)
 
 You may now return to CyTube and resume viewing normally.
