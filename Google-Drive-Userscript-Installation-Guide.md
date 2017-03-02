@@ -16,7 +16,7 @@ If you already know what a userscript is, you can get it from this link to the [
 
 ***
 # Purpose
-Since support for Google Drive media on CyTube was launched in early 2014, it has broken at least
+Since support for Google Drive media on CyTube was launched in early 2014, it has broken at least  
 4-5 times. Each time, it required more effort to repair and disrupted the operation of
 many channels. Because there is no official API for it like there is
 for YouTube media, support for it relies on undocumented tricks.
