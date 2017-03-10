@@ -65,7 +65,8 @@ The installation process for other browsers should work in much the same way:
 # Troubleshooting
 
 ## Third-party cookies
-In both the Chrome and the Firefox installations of the userscript, **it's important that your browser does not block third-party cookies**.
+In both the Chrome and the Firefox installations of the userscript, **it's important that your browser does not block third-party cookies**.  CyTube itself does not use third-party cookies, but Google Drive requires them to be enabled in order to function.
+
 ### Chrome
 In Chrome, the setting for third-party cookies is found by entering **chrome://settings/content** into the omnibox. Either the checkbox for **Block third-party cookies and site data** should be unchecked, or an exception for **cytu.be** should be made by clicking on the **Manage exceptions...** button.
 ![](http://i.imgur.com/LCUiEVd.png)
@@ -74,6 +75,6 @@ In Firefox, the third-party cookies setting is found from entering **about:prefe
 ![](http://i.imgur.com/RQtbCnX.png)
 
 ## AdBlock and Privacy Badger
-Other extensions such as AdBlock and Privacy Badger may also block the necessary trackers for Google Drive media playback on CyTube, even if third-party cookies are not blocked. Disabling the AdBlock or Privacy Badger extensions while on the CyTube site should fix this problem.
+Other extensions such as AdBlock and Privacy Badger may also block the necessary trackers for Google Drive media playback on CyTube, even if third-party cookies are not blocked. Disabling the AdBlock or Privacy Badger extensions while on the CyTube site should fix this problem.  CyTube does not show ads or use invasive tracking content, but Google Drive may have issues with it.
 
 ***
