@@ -48,7 +48,7 @@ with common problems and questions.
   - Dailymotion
   - Google Drive: `https://docs.google.com/file/d/(doc id)/edit` or
     `https://drive.google.com/open?id=(doc id)`
-    * As of 14 September 2015, Google has made a breaking change and Google Drive videos on CyTube use a hacky flash player solution that may or may not work for you.
+    * Due to continual breaking changes, playing Google Drive videos now requires a userscript.
     * Find the video in your drive, right click it, click "Share...", then click
       "Get shareable link".
 
