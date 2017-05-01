@@ -96,6 +96,14 @@ CREATE DATABASE cytube3;
 QUIT;
 ```
 
+### Note for MySQL users
+
+If you are using MySQL (not the MariaDB fork), you may run into issues with CyTube's use of `DEFAULT 0` for certain timestamp columns, resulting in this error: `Error: ER_INVALID_DEFAULT: Invalid default value for 'last_loaded'`.  This is because MySQL defaults to setting SQL mode `NO_ZERO_DATE`, which is deprecated.  You can fix it by running the following command as the MySQL root user:
+
+```sql
+SET GLOBAL sql_mode = replace(@@global.sql_mode, 'NO_ZERO_DATE,', '');
+```
+
 ## Configuration File
 
 **NOTE: The configuration file is somewhat confusing and messy.  This is a known issue that I'm planning to work on.**
