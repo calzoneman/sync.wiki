@@ -1,4 +1,4 @@
-This guide will walk you through installing and configuring CyTube on a Linux server.  If you have questions, feel free to stop by IRC ([irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube)).  calzoneman is the developer behind CyTube, but nuclearace has a lot of experience with it and can answer most of your questions if cal isn't around.
+This guide will walk you through installing and configuring CyTube on a Linux server.  If you have questions, feel free to stop by IRC ([irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube)).  calzoneman is the developer behind CyTube, but other users in the channel may be able to help as well.
 
 # Table of Contents
   1. [Requirements](#wiki-requirements)
@@ -41,7 +41,7 @@ Please make sure that during the installation of MySQL, you choose a secure pass
 
 ## node.js
 
-For best results, use node.js 4.x (LTS) or 5.x (stable).  v0.12.x and v0.10.x are no longer supported and will not run CyTube.  Most Debian and Red Hat based distributions do **not** include a reasonably up to date version of node.js, so I recommend following the instructions on https://nodejs.org/en/download/package-manager/ to install it from the third-party nodesource repo.
+For best results, use the current LTS or Stable release of node.js.  v0.12.x and v0.10.x are no longer supported and will not run CyTube.  Most Debian and Red Hat based distributions do **not** include a reasonably up to date version of node.js, so I recommend following the instructions on https://nodejs.org/en/download/package-manager/ to install it from the third-party nodesource repo.
 
 # Installation of CyTube 3.0
 
