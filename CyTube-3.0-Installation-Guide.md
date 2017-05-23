@@ -144,8 +144,55 @@ There are a few options for keeping the server running after you close your SSH 
   * screen
   * tmux
   * [upstart](http://upstart.ubuntu.com/)
+  * forever
 
-nohup, screen, and tmux are all available as packages on major distributions.  upstart is available on Ubuntu 6.10 and later.  I have also provided a simple `run.sh` script that will automatically restart the server if it crashes.  On my server, I launch it as `screen ./run.sh`.
+nohup, screen, and tmux are all available as packages on major distributions. Forever comes with npm. upstart is available on Ubuntu 6.10 and later.  I have also provided a simple `run.sh` script that will automatically restart the server if it crashes.  On my server, I launch it as `screen ./run.sh`.
+
+
+### Forever setup
+
+Install forever with this command:
+
+```bash
+sudo npm install -g forever
+```
+
+And then start cytube with:
+
+```bash
+forever node.js
+```
+
+Or as a service:
+
+```bash
+forever start node.js
+```
+
+Forever restarts your app when it crashes or stops for some reason. To restrict restarts to 5 you could use:
+
+```bash
+forever -m5 node.js
+```
+
+To list all running processes:
+
+```bash
+forever list
+```
+
+Note the integer in the brackets and use it as following to stop a process:
+
+```bash
+forever stop 0
+```
+
+Restarting a running process goes:
+
+```bash
+forever restart 0
+```
+
 
 ### Upstart Example
 
