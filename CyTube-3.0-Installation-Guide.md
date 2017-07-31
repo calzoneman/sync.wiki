@@ -160,19 +160,19 @@ sudo npm install -g forever
 And then start cytube with:
 
 ```bash
-forever node.js
+forever index.js
 ```
 
 Or as a service:
 
 ```bash
-forever start node.js
+forever start index.js
 ```
 
 Forever restarts your app when it crashes or stops for some reason. To restrict restarts to 5 you could use:
 
 ```bash
-forever -m5 node.js
+forever -m5 index.js
 ```
 
 To list all running processes:
