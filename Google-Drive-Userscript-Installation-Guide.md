@@ -8,11 +8,11 @@ If you already know what a userscript is, you can get it from this link to the [
 2. [Chrome](#wiki-chrome)
 3. [Firefox](#wiki-firefox)
 4. [Other browsers](#wiki-other-browsers)
-5. [Troubleshooting] (#wiki-troubleshooting)  
-    5.1. [Third-party cookies] (#wiki-third-party-cookies)  
-          5.1.1. [Chrome] (#wiki-#chrome-1)  
-          5.1.2. [Firefox] (#wiki-#firefox-1)  
-    5.2. [AdBlock and Privacy Badger] (#wiki-adblock-and-privacy-badger)  
+5. [Troubleshooting](#wiki-troubleshooting)  
+    5.1. [Third-party cookies](#wiki-third-party-cookies)  
+          5.1.1. [Chrome](#wiki-#chrome-1)  
+          5.1.2. [Firefox](#wiki-#firefox-1)  
+    5.2. [AdBlock and Privacy Badger](#wiki-adblock-and-privacy-badger)  
 
 ***
 # Purpose
