@@ -11,6 +11,8 @@ This guide will walk you through installing and configuring CyTube on a Linux se
 
 # Requirements
 
+Requirements listed are for the server.  The website itself is compatible with most modern browsers (older devices, such as mobile phones and game consoles, may have compatibility issues).
+
 ## Operating System
 
 | **OS** | **Supported** | **Notes** |
