@@ -11,9 +11,23 @@ This guide will walk you through installing and configuring CyTube on a Linux se
 
 # Requirements
 
-The officially supported platform for hosting a CyTube server is Linux.  I recommend Debian 8 "Jessie", but Debian 7 "Wheezy" or newer versions of Ubuntu (14.04 LTS or newer) work as well.  People have also run CyTube on Mac OS X, FreeBSD, and Solaris, although I don't test on these platforms so I cannot guarantee it will work.  **Windows is explicitly not supported.**
+## Operating System
 
-CyTube is relatively lightweight in terms of CPU, memory, and bandwidth usage.  However, due to the software used, it will not run on shared webhosting; it requires a VPS or dedicated server.  I recommend at least 256MB RAM for a small server (this is for both CyTube and MySQL RAM usage).  People have gotten by with less, but having sufficient RAM for MySQL to hold the database in memory will improve performance.
+| **OS** | **Supported** | **Notes** |
+| -- | -- | -- |
+| Linux | **Yes** | Older distributions (e.g. Ubuntu 12.04) may have compatibility issues with newer versions of the code. |
+| OS X/macOS | **Unofficially** ||
+| FreeBSD | **Unofficially** | It has been a while since I tested this |
+| Solaris | **Unofficially** | I only know of one person who submitted a patch for Solaris compatibility; I've never tried it myself |
+| Windows | **No** | People have submitted reports of incompatibility in the past.  I don't currently have plans to investigate this. |
+
+If you would like to report a compatibility issue or a known-working operating system that is not listed here, feel free to edit this wiki page and/or open an issue.
+
+## System Requirements
+
+CyTube is relatively lightweight in terms of CPU, memory, and bandwidth usage.  However, due to the software used, it will not run on shared webhosting; it requires a VPS or dedicated server.  I recommend at least 256MB RAM for a small server.  People have gotten by with less, but having sufficient RAM for MySQL to hold the database in memory will improve performance.
+
+**Note 2017/12/01:** It has been a while since I actually tested on a machine this small; it's possible the newer versions of the software and its dependencies require more memory.  All official CyTube servers have at least 1GB RAM, although they are handling a lot more traffic than a smaller deployment would.  **TODO:** this should be validated in a VM and the wiki updated.
 
 **NOTE:** while CyTube itself does not use much memory, `npm` will happily eat up gigabytes installing the dependencies.  You may need to use alternative installers, or temporarily increase the memory for installation if using a virtual machine.
 
