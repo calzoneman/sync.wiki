@@ -20,6 +20,7 @@ Frequently Asked Questions
     channel?](#why-dont-chat-and-the-video-load-when-i-join-a-channel)
   - [How do I enable subtitles on Google Drive
     videos?](#how-do-i-enable-subtitles-on-google-drive-videos)
+  - [Is there a mobile app for iOS/Android?](#is-there-a-mobile-app-available-for-iosandroid)
 
 ### Don't see your question here? ###
 
