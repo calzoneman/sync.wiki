@@ -167,3 +167,9 @@ As of July 28th, 2015, it is now possible to use Google Drive subtitles on
 CyTube.  Please see
 [here](https://github.com/calzoneman/sync/blob/3.0/docs/google-drive-subtitles.md)
 for instructions on adding subtitles to your Google Drive videos.
+
+## Is there a mobile app available for iOS/Android? ##
+
+Not at this time.  nuclearace created [a chat-only app for iOS](https://github.com/nuclearace/CytubeChatiOS), but this is no longer actively developed.  Right now I don't have any plans to work on iOS/Android apps since most of my free time that I dedicate to CyTube is spent keeping the lights on for the website.
+
+If someone wants to take a shot at creating a mobile application, I'm open to contributions :)
