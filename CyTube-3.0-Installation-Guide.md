@@ -9,6 +9,16 @@ This guide will walk you through installing and configuring CyTube on a Linux se
   6. [Maintenance](#wiki-maintenance)
   7. [Importing a CyTube 2.4.6 database](#wiki-importing-a-cytube-246-database)
 
+# Disclaimer
+
+The current installation and configuration procedures are not beginner-friendly.  This is something I hope to address in the future (simplifying installation and configuration), but as of today, it is what it is.  If you don't have knowledge/experience in the following areas, you are likely to have a difficult time installing and operating this server software:
+
+  * Linux system administration
+  * Webserver administration
+  * Web development
+  * Database administration
+  * Basic debugging skills
+
 # Requirements
 
 Requirements listed are for the server.  The website itself is compatible with most modern browsers (older devices, such as mobile phones and game consoles, may have compatibility issues).
