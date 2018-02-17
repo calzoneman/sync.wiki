@@ -21,6 +21,7 @@ Frequently Asked Questions
   - [How do I enable subtitles on Google Drive
     videos?](#how-do-i-enable-subtitles-on-google-drive-videos)
   - [Is there a mobile app for iOS/Android?](#is-there-a-mobile-app-available-for-iosandroid)
+  - [Can you add support for Kisscartoon/Kissanime?](#can-you-add-support-for-kisscartoonkissanime)
 
 ### Don't see your question here? ###
 
