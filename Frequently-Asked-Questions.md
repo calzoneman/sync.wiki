@@ -174,3 +174,7 @@ for instructions on adding subtitles to your Google Drive videos.
 Not at this time.  nuclearace created [a chat-only app for iOS](https://github.com/nuclearace/CytubeChatiOS), but this is no longer actively developed.  Right now I don't have any plans to work on iOS/Android apps since most of my free time that I dedicate to CyTube is spent keeping the lights on for the website.
 
 If someone wants to take a shot at creating a mobile application, I'm open to contributions :)
+
+## Can you add support for Kisscartoon/Kissanime? ##
+
+Unfortunately no.  The creators of those website have gone to great lengths to prevent other websites from embedding their content, including encrypting their video links so they can't easily be extracted from the page.
