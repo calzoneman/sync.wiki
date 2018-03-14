@@ -8,8 +8,6 @@ Google Drive Userscript Installation Guide: https://github.com/calzoneman/sync/w
 
 Guidelines for issue reporting: https://github.com/calzoneman/sync/wiki/Reporting-an-Issue
 
-Installation (v2.4.6 - OUTDATED): https://github.com/calzoneman/sync/wiki/Installing
-
 Beginner's Guide (v2.x - OUTDATED): https://github.com/calzoneman/sync/wiki/Beginner%27s-Guide-and-FAQ
 
 CyTube Bot: - https://github.com/nuclearace/CytubeBot
