@@ -1,4 +1,4 @@
-This guide will walk you through installing and configuring CyTube on a Linux server.  If you have questions, feel free to stop by IRC ([irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube)).  calzoneman is the developer behind CyTube, but other users in the channel may be able to help as well.
+This guide will walk you through installing and configuring CyTube on a Linux server.  If you have questions, feel free to stop by IRC ([irc.esper.net#cytube](http://webchat.esper.net/?channels=cytube)).  calzoneman is the developer behind CyTube, but other users in the channel may be able to help as well.
 
 # Table of Contents
   1. [Requirements](#wiki-requirements)
