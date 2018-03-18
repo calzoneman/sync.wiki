@@ -26,7 +26,7 @@ Frequently Asked Questions
 ### Don't see your question here? ###
 
 Community support for CyTube is provided on
-[6IRC](http://webchat.6irc.net/?channels=cytube).  Please be patient; users in
+[irc.esper.net#cytube](http://webchat.esper.net/?channels=cytube).  Please be patient; users in
 the support channel may not respond immediately.  Most of the users in the
 channel are in the United States, so if you have trouble getting a response,
 please try to come during USA daytime hours.
