@@ -87,9 +87,17 @@ You can optionally specify a folder name after the repository URL to rename the 
 
 ## NPM dependencies
 
+**DO NOT RUN NPM AS ROOT.**  `npm` does not run pre/postinstall scripts when executed as root, for safety reasons, but [logs a warning instead of failing](https://github.com/npm/npm/issues/18060).  This causes the installation to be incomplete, and the software won't work correctly.
+
+Even if you plan to use the setuid feature to run as root and drop privileges, the software should be installed as a non-root user.
+
 ```sh
 cd sync
-npm install
+if [ "$(whoami)" = "root" ]; then
+  echo "Do not run this as root!"
+else
+  npm install
+fi
 ```
 
 ### npm performance
