@@ -22,6 +22,7 @@ Frequently Asked Questions
     videos?](#how-do-i-enable-subtitles-on-google-drive-videos)
   - [Is there a mobile app for iOS/Android?](#is-there-a-mobile-app-available-for-iosandroid)
   - [Can you add support for Kisscartoon/Kissanime?](#can-you-add-support-for-kisscartoonkissanime)
+  - [Why do direct links have to be HTTPS?](#why-do-direct-links-have-to-be-https)
 
 ### Don't see your question here? ###
 
@@ -179,3 +180,9 @@ If someone wants to take a shot at creating a mobile application, I'm open to co
 ## Can you add support for Kisscartoon/Kissanime? ##
 
 Unfortunately no.  The creators of those website have gone to great lengths to prevent other websites from embedding their content, including encrypting their video links so they can't easily be extracted from the page.
+
+## Why do direct links have to be HTTPS? ##
+
+Since CyTube's page is loaded over HTTPS, browser security policy prevents loading any non-HTTPS "active content" on the page.  This means that if CyTube were to allow you to add a plain HTTP video, it simply wouldn't load for anyone.
+
+In January of 2017, the decision was made to migrate CyTube fully to HTTPS pages due to announcements from browser vendors such as Chrome and Firefox that they would begin flagging non-HTTPS websites with login forms as "insecure" and display scary warnings to users.  At that time, an analysis of video content played on CyTube showed that less than 1% of all videos played would be impacted by the move to HTTPS-only.
