@@ -185,4 +185,4 @@ Unfortunately no.  The creators of those website have gone to great lengths to p
 
 Since CyTube's page is loaded over HTTPS, browser security policy prevents loading any non-HTTPS "active content" on the page.  This means that if CyTube were to allow you to add a plain HTTP video, it simply wouldn't load for anyone.
 
-In January of 2017, the decision was made to migrate CyTube fully to HTTPS pages due to announcements from browser vendors such as Chrome and Firefox that they would begin flagging non-HTTPS websites with login forms as "insecure" and display scary warnings to users.  At that time, an analysis of video content played on CyTube showed that less than 1% of all videos played would be impacted by the move to HTTPS-only.
+In January of 2017, the decision was made to migrate CyTube fully to HTTPS pages due to announcements from browser vendors such as Chrome and Firefox that they would begin flagging non-HTTPS websites as "insecure" and display scary warnings to users.  At that time, an analysis of video content played on CyTube showed that less than 1% of all videos played would be impacted by the move to HTTPS-only.
