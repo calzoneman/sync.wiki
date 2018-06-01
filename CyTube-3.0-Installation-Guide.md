@@ -27,7 +27,8 @@ Requirements listed are for the server.  The website itself is compatible with m
 
 | **OS** | **Supported** | **Notes** |
 | -- | -- | -- |
-| Linux | **Yes** | Older distributions (e.g. Ubuntu 12.04) may have compatibility issues with newer versions of the code. |
+| Linux (64-bit/amd64) | **Yes** | Older distributions (e.g. Ubuntu 12.04) may have compatibility issues with newer versions of the code. |
+| Linux (32-bit/x86) | **?** | I don't own an x86 machine anymore and don't test on this architecture.  Some dependencies with C++ bindings may not work. |
 | OS X/macOS | **Unofficially** ||
 | FreeBSD | **Unofficially** | It has been a while since I tested this |
 | Solaris | **Unofficially** | I only know of one person who submitted a patch for Solaris compatibility; I've never tried it myself |
