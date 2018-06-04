@@ -68,7 +68,7 @@ Please make sure that during the installation of MySQL, you choose a secure pass
 
 ## node.js
 
-For best results, use the current LTS or Stable release of node.js.  v0.12.x and v0.10.x are no longer supported and will not run CyTube.  Most Debian and Red Hat based distributions do **not** include a reasonably up to date version of node.js, so I recommend following the instructions on https://nodejs.org/en/download/package-manager/ to install it from the third-party nodesource repo.
+For best results, use the current LTS or Stable release of node.js (please reference [the node.js release schedule](https://github.com/nodejs/Release) and [official website](https://nodejs.org/en/).  v0.12.x and v0.10.x are no longer supported and will not run CyTube.  Many Debian and Red Hat based distributions **do not** include a suitably up to date version of node.js, so I recommend following the instructions on https://nodejs.org/en/download/package-manager/ to install it from the third-party nodesource repo.  Otherwise, you can compile it yourself or download a precompiled release from the node.js website.
 
 # Installation of CyTube 3.0
 
