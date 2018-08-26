@@ -101,8 +101,8 @@ From your channel page (/r/channelname), users with moderator or higher rank wil
   * Max video length: Specify the maximum duration of a playlist item.  Set this to `00:00:00` to allow unlimited length
   * Auto-AFK Delay: After this many seconds of a user sending no chat messages and not voteskipping, the user will be automatically marked as "AFK"
   * Throttle chat: Enables a flood filter that will limit how quickly a user can send chat messages
-  * # of messages allowed before throttling: When Throttle chat is active, the number of messages a user can send with no time delay before the flood filter engages
-  * # of messages allowed per second: After the above limit is exceeded, only this many messages are allowed per second.  Additional messages are ignored.
+  * \# of messages allowed before throttling: When Throttle chat is active, the number of messages a user can send with no time delay before the flood filter engages
+  * \# of messages allowed per second: After the above limit is exceeded, only this many messages are allowed per second.  Additional messages are ignored.
 
 #### Admin Settings
 
