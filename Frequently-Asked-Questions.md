@@ -181,6 +181,10 @@ If someone wants to take a shot at creating a mobile application, I'm open to co
 
 Unfortunately no.  The creators of those website have gone to great lengths to prevent other websites from embedding their content, including encrypting their video links so they can't easily be extracted from the page.
 
+## Can you add support for mega.nz? ##
+
+Unfortunately, no.  mega.nz's embedded video player only works on the mega.nz website itself; they do not allow embedding their content on other websites.
+
 ## Why do direct links have to be HTTPS? ##
 
 Since CyTube's page is loaded over HTTPS, browser security policy prevents loading any non-HTTPS "active content" on the page.  This means that if CyTube were to allow you to add a plain HTTP video, it simply wouldn't load for anyone.
