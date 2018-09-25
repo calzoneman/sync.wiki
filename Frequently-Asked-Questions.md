@@ -39,53 +39,27 @@ with common problems and questions.
 
 ## Which media providers are supported? ##
 
-**Video Providers**
+The following services are supported:
 
-  - YouTube:
-    * Single video: `https://www.youtube.com/watch?v=(video id)` or
-      `https://youtu.be/(video id)`
-    * Playlist: `https://www.youtube.com/playlist?list=(playlist id)`
+  - YouTube (videos, playlists)
   - Vimeo
-  - Vid.me
-  - Streamable.com
   - Dailymotion
+  - Soundcloud
+  - Streamable.com
   - Google Drive: `https://docs.google.com/file/d/(doc id)/edit` or
     `https://drive.google.com/open?id=(doc id)`
     * Due to continual breaking changes, playing Google Drive videos now requires a userscript.
     * Find the video in your drive, right click it, click "Share...", then click
       "Get shareable link".
-
-**Audio Providers**
-
-  - Soundcloud
-
-**Streaming Providers**
-
-  - Twitch
-    * Recorded videos on Twitch are also supported
-  - Hitbox
   - Livestream.com
-  - Ustream
-  - RTMP streams: `rtmp://(stream link)`
+  - Twitch (streams, VODs, clips)
+  - UStream
+  - Smashcast
+  - Mixer
 
-**Misc**
+### Self-hosted content
 
-  - H.264 encoded MP4 and FLV, VP8/VP9 encoded WebM, and Ogg/Theora videos can
-    be added as a direct link to the video file.†
-    * If you are trying to share a video that's on your computer, you will first
-      need to upload it to a suitable host.  Unless you are running your own
-      webserver (most public file hosting sites will not work), you are better
-      off using one of the other video providers listed above.
-  - MP3 and Ogg/Vorbis audio files can be added as a direct link to the audio
-    file.†
-  - `<iframe>` embeds from other websites can be embedded, however **these
-    cannot be synchronized**.
-
-† Direct links can only be added when ffmpeg is installed on the server and
-enabled in the CyTube configuration file.  Additionally, these are just the
-codecs that are accepted by CyTube; if you are using an old version of ffmpeg
-then some of these supported codecs may result in errors (e.g. VP9 is not
-readable by the version of libav-tools in Debian wheezy stable).
+Those with their own server equipment can also host their own content and embed it on CyTube.  Please refer to https://github.com/calzoneman/sync/blob/3.0/docs/custom-media.md.
 
 ## For direct links, why can't I add MKV, AVI, or some other video format? ##
 
