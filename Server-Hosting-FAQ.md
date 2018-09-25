@@ -19,6 +19,10 @@ Dumping some questions I plan to add more detailed answers for
 
 This not configurable, and would require changes to the code.  It is possible to prevent users from registering channels by setting `max-channels-per-user` to `0` in `config.yaml`, but website administrators will still be able to bypass this limit, and channels will still be linked by `/r/channelname` (with an index page at `/`).
 
+## Can I disable user registration?
+
+As above, this is not a configurable option.  However, it is possible to prevent users from registering accounts by setting `max-accounts-per-ip` to `0` in `config.yaml`.
+
 ## Can I change the channel path from `/r/` to something else?
 
 Yes; set `channel-path` in `config.yaml`.
