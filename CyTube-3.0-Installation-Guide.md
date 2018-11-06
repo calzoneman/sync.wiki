@@ -7,7 +7,6 @@ This guide will walk you through installing and configuring CyTube on a Linux se
   4. [Configuration](#wiki-configuration)
   5. [Running](#wiki-running)
   6. [Maintenance](#wiki-maintenance)
-  7. [Importing a CyTube 2.4.6 database](#wiki-importing-a-cytube-246-database)
 
 # Disclaimer
 
