@@ -57,8 +57,8 @@ CyTube has a standalone webserver, so it is not necessary to use Apache or anoth
 ## Dependencies
 ### Debian / Ubuntu
 ```sh
-apt update && apt upgrade
-apt install build-essential git python mariadb-server
+sudo apt update && apt upgrade
+sudo apt install build-essential git mariadb-server
 ```
 
 Refer to https://github.com/nodesource/distributions/blob/master/README.md to install node.js
