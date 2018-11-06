@@ -275,32 +275,50 @@ You should take frequent backups in case something happens to your server.  The 
 mysqldump --quick --skip-lock-tables -u cytube -psupersecretpassword cytube > my_database_backup.sql
 tar cjf my_channels_backup.tar.bz2 chandump
 ```
+# Appendix A: Example config using nginx with SSL
 
-# Importing a CyTube 2.4.6 database
+This example configuration shows how to set up nginx as a reverse proxy for CyTube's webserver and enable SSL.  Note that the reverse proxy only proxies HTTP requests; websockets connect directly through the https port configured in CyTube's config.yaml.
 
-CyTube 3.0 uses a slightly different database format than previous versions.  I have provided an import script which will copy data over to the new format.
+```
+# /etc/nginx/sites-available/cytube
+server {
+        listen 443 ssl;
+        server_name sub.example.com;
 
-First, create a new database for CyTube 3:
+        ssl_prefer_server_ciphers on;
+        ssl_certificate /etc/letsencrypt/live/sub.example.com/fullchain.pem;
+        ssl_certificate_key /etc/letsencrypt/live/sub.example.com/privkey.pem;
 
-```sh
-mysql -u root -p
-# ENTER PASSWORD
+        location ~ .* {
+                proxy_pass http://127.0.0.1:8080;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                proxy_set_header X-Forwarded-Proto $scheme;
+                proxy_set_header Host $http_host;
+        }
+}
 ```
 
-```sql
-GRANT ALL PRIVILEGES ON cytube3.* TO cytube@localhost;
-CREATE DATABASE cytube3;
-QUIT;
 ```
+# config.yaml
+listen:
+  - ip: ''
+    port: 8080
+    http: true
+  - ip: ''
+    port: 8443
+    https: true
+    io: true
 
-Next, run `import.js`:
+http:
+  root-domain: 'sub.example.com'
 
-```sh
-node import.js | tee output.txt
+https:
+  enabled: true
+  default-port: 8443
+  domain: 'https://sub.example.com'
+  keyfile: 'privkey.pem'
+  passphrase: ''
+  certfile: 'fullchain.pem'
+  cafile: ''
+  ciphers: 'HIGH:!DSS:!aNULL@STRENGTH'
 ```
-
-The `| tee output.txt` saves all console output to a file so you can inspect it for errors if necessary.  Enter the appropriate database details, and wait for the script to import.  It will log everything it imports.
-
-Copy the `chandump` folder from your old CyTube Directory to your CyTube 3 folder.
-
-Once the import script has finished, you can begin using CyTube 3.  Be sure to inspect for errors before you delete any data from your CyTube 2 database!
