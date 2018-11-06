@@ -103,15 +103,13 @@ fi
 
 ### npm performance
 
-CyTube has a lot of dependencies, and some of them bring in very large dependency trees (for example, `babel`).  For this reason, `npm install` may attempt to consume several gigabytes of RAM and fail when running out of memory, which leads to errors due to an incomplete installation.  On systems with a small amount of RAM, you can try using an alternative installer like [`pnpm`](https://github.com/rstacruz/pnpm):
+CyTube has a lot of dependencies, and some of them bring in very large dependency trees (for example, `babel`).  For this reason, `npm install` may attempt to consume several gigabytes of RAM and fail when running out of memory, which leads to errors due to an incomplete installation.  On systems with a small amount of RAM, you can try using an alternative installer like [`pnpm`](https://github.com/rstacruz/pnpm) or [`yarn`](https://yarnpkg.com/en/) (**Note:** these seem to be broken with CyTube at the moment -- needs investigation).
 
 ```
 sudo npm install -g pnpm node-gyp
 rm -rf node_modules
 pnpm install
 ```
-
-If this does not work, you can try using my janky little script that installs modules one at a time: https://gist.github.com/calzoneman/73929b0215cc5332367b9283fdf18aec
 
 # Configuration
 
