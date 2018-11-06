@@ -61,6 +61,8 @@ apt update && apt upgrade
 apt install build-essential git python mariadb-server
 ```
 
+Refer to https://github.com/nodesource/distributions/blob/master/README.md to install node.js
+
 ### CentOS
 
   * The CentOS instructions were contributed by a user many years ago and haven't been tested recently.  Feel free to update the wiki if changes are needed.
@@ -69,6 +71,8 @@ apt install build-essential git python mariadb-server
 yum update
 yum install git openssl-devel gcc-c++ mysql-server mysql mysql-devel mysql-libs
 ```
+
+Refer to https://github.com/nodesource/distributions/blob/master/README.md to install node.js
 
 # Installation of CyTube 3.0
 
