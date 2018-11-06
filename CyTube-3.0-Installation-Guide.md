@@ -149,7 +149,6 @@ cp config.template.yaml config.yaml
 
 Next, edit `config.yaml` with your favorite text editor.  The template is well-commented with what most of the config keys are for, so I will omit explaining all of them in detail, but I would like to make a few general notes:
 
-  * The server dynamically generates links as `http://http.domain:http.port/path`.  If you want to override this, you can set `http.full-address` to the desired root.  For example, http://cytu.be runs on port 8080, but I want requests to go through nginx on port 80 rather than `http://cytu.be:8080`, so I have `full-address: 'http://cytu.be'` in the `http` block of my configuration.
   * `http.root-domain` has to do with the way cookies work.  If your server will be accessible from multiple subdomains (e.g. `a.mysite.com`, `b.mysite.com`), then you must set the root domain to the common domain between them (e.g. `mysite.com`).
   * As a convention, keys called `host` specify an IP address to bind to (if your server has multiple IP addresses), and keys called `domain` specify the domain name (e.g. `mysite.com`).
   * Binding a port number below 1000 requires running the server as root.  This is one of the reasons I use nginx as a reverse proxy.
