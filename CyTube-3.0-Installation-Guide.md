@@ -39,19 +39,14 @@ This guide assumes you have full root access to the machine; I don't support Saa
 
 ## System Requirements
 
-CyTube is relatively lightweight in terms of CPU, memory, and bandwidth usage.  However, due to the software used, it will not run on shared webhosting; it requires a VPS or dedicated server.  I recommend at least 256MB RAM for a small server.  People have gotten by with less, but having sufficient RAM for MySQL to hold the database in memory will improve performance.
-
-**Note 2017/12/01:** It has been a while since I actually tested on a machine this small; it's possible the newer versions of the software and its dependencies require more memory.  All official CyTube servers have at least 1GB RAM, although they are handling a lot more traffic than a smaller deployment would.  **TODO:** this should be validated in a VM and the wiki updated.
-
-**NOTE:** while CyTube itself does not use much memory, `npm` will happily eat up gigabytes installing the dependencies.  You may need to use alternative installers, or temporarily increase the memory for installation if using a virtual machine.
-
-CyTube has a standalone webserver, so it is not necessary to use Apache or another webserver to serve content.  You may use a 3rd party webserver in reverse proxy mode if you wish. [cytu.be](http://cytu.be) runs nginx, which proxies back good requests to CyTube (and takes care of blocking bad requests and rate limiting before requests even reach CyTube).  Configuring a reverse proxy is outside the scope of this guide.
+CyTube is relatively lightweight in terms of CPU, memory, and bandwidth usage.  For a small instance, you can host a reverse proxy such as nginx, the MySQL/MariaDB database, and CyTube's node.js process within 512MB of RAM (for example, a t2.nano instance from EC2).  However, such small amounts of RAM may require workarounds for `npm install` (more details below).
 
 ## Software Requirements
 
   * MySQL/MariaDB must be at least version 5.5.3 for compatibility with the utf8mb4 character set.
   * The current [Active LTS](https://github.com/nodejs/Release) of node.js is recommended.  The bleeding edge (latest version) may not be supported yet, and support for older versions is frequently dropped to take advantage of newer features.  You can check the version by running `node -v`
   * CyTube will require its own non-root user to run as.  **Running as root is not supported.**  New users can easily be added on linux with `useradd` (refer to your distribution's documentation as needed)
+  * (Optional) nginx for reverse proxying web content.  Setup is outside the scope of this guide.
 
 # Installation of prerequisites
 ## Dependencies
@@ -103,13 +98,7 @@ fi
 
 ### npm performance
 
-CyTube has a lot of dependencies, and some of them bring in very large dependency trees (for example, `babel`).  For this reason, `npm install` may attempt to consume several gigabytes of RAM and fail when running out of memory, which leads to errors due to an incomplete installation.  On systems with a small amount of RAM, you can try using an alternative installer like [`pnpm`](https://github.com/rstacruz/pnpm) or [`yarn`](https://yarnpkg.com/en/) (**Note:** these seem to be broken with CyTube at the moment -- needs investigation).
-
-```
-sudo npm install -g pnpm node-gyp
-rm -rf node_modules
-pnpm install
-```
+CyTube has a lot of dependencies due to the nature of node's ecosystem, and some of them bring in very large dependency trees (for example, `babel`) or require compilation of C++ bindings.  On systems with <1GB of available memory, the installation process may run out of memory and fail.  In this case, you are better off running `npm install` on a similar system with more memory and copying the `node_modules` folder to the server with less memory (then running `npm run postinstall` to perform the final build step).
 
 # Configuration
 
