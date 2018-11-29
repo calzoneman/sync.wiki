@@ -52,7 +52,7 @@ CyTube is relatively lightweight in terms of CPU, memory, and bandwidth usage.  
 ## Dependencies
 ### Debian / Ubuntu
 ```sh
-sudo apt update && apt upgrade
+sudo apt update && sudo apt upgrade
 sudo apt install build-essential git mariadb-server
 ```
 
