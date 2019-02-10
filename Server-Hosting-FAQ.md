@@ -15,7 +15,7 @@ Dumping some questions I plan to add more detailed answers for
   - common causes of npm errors
   - missing www/js/player.js due to npm installation failure, maybe add a sanity check on startup
   - EADDRINUSE
-  - Can't access page (could be caused by process not running, port not bound, etc.)
+  - Can't access page (could be caused by process not running, port not bound, firewall etc.)
 
 ## Can I set up a server with a single channel / disable channel registration?
 
