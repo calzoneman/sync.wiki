@@ -18,6 +18,10 @@ Dumping some questions I plan to add more detailed answers for
   - Can't access page (could be caused by process not running, port not bound, firewall etc.)
 * Current state of HTTPS mess
 
+## What are the limits for user count?
+
+I can get about 2,000 users on one 2GB server.  The primary bottleneck is how the users are distributed: 10 users each in 200 channels tends to perform a lot better than 2,000 users all in one channel.  If you have sufficiently many channels that you want to split them across multiple servers, it is possible, but the feature is not documented, so please reach out to me.
+
 ## Can I set up a server with a single channel / disable channel registration?
 
 This not configurable, and would require changes to the code.  It is possible to prevent users from registering channels by setting `max-channels-per-user` to `0` in `config.yaml`, but website administrators will still be able to bypass this limit, and channels will still be linked by `/r/channelname` (with an index page at `/`).
