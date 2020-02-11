@@ -34,3 +34,37 @@ As above, this is not a configurable option.  However, it is possible to prevent
 
 Yes; set `channel-path` in `config.yaml`.
 
+## Why do I get an error loading socket.io when I use a reverse proxy for HTTPS?
+
+The current configuration format doesn't really support reverse proxying socket.io (however, reverse proxying HTTP is fine) and additionally the configuration format is janky even for allowing passthrough.  Basically, you need something like this:
+
+```
+# config.yaml
+listen:
+  - ip: ''
+    port: 8080
+    http: true
+  - ip: ''
+    port: 8443
+    https: true
+    io: true
+
+http:
+  root-domain: 'sub.example.com'
+
+https:
+  enabled: true
+  default-port: 8443
+  domain: 'https://sub.example.com'
+  keyfile: 'privkey.pem'
+  passphrase: ''
+  certfile: 'fullchain.pem'
+  cafile: ''
+  ciphers: 'HIGH:!DSS:!aNULL@STRENGTH'
+```
+
+The reason is because:
+
+  * Your website is HTTPS, so for security policy reasons the socket.io endpoint must be HTTPS or browsers will reject the connection
+  * CyTube inherits socket.io TLS configuration from the `https:` block
+  * Therefore you need a `listener` with both `io: true` and `https: true`, and you need to set `https`/`enabled: true` and configure the certificate accordingly
