@@ -322,4 +322,4 @@ See the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions
 
 ## Help / Support
 
-If you need help, feel free to join [irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube).  calzoneman is the developer, nuclearace is a CyTube admin, and many other people in the channel can help with common questions.
+If you need help, feel free to join [irc.esper.net#cytube](https://webchat.esper.net/?channels=cytube).  calzoneman is the developer, nuclearace is a CyTube admin, and many other people in the channel can help with common questions.
