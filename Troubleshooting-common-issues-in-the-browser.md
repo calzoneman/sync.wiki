@@ -2,6 +2,8 @@
 
 This error message is internal to the YouTube player and typically means one or more of YouTube's resources failed to load.  This can sometimes be caused by privacy-oriented browser extensions (ad blockers, script blockers, PrivacyBadger, etc.) which prevent YouTube's scripts from loading on CyTube.
 
+**2020-03-27: Many users are experiencing problems with ad-blocking extensions breaking YouTube's embedded player.  Please try disabling your ad-blocking extension and/or whitelisting YouTube**
+
 Try:
 
 1. Disable all extensions and restart your browser.  See if YouTube videos are now working.
