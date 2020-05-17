@@ -23,7 +23,7 @@ Chat filters: [User Guide](https://github.com/calzoneman/sync/wiki/CyTube-3.0-Us
 Custom Media Manifest Specification: https://github.com/calzoneman/sync/blob/3.0/docs/custom-media.md
 
 Google Drive Userscript Installation Guide: https://github.com/calzoneman/sync/wiki/Google-Drive-Userscript-Installation-Guide
- <sup>unsupported<sup>
+ <sup>deprecated (with no replacement)<sup>
 
 ***
 ### External Access:
