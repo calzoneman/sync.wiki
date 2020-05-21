@@ -166,4 +166,4 @@ If you are hosting your own content, you can get a free and easy SSL certificate
 
 The [Which media providers are supported?](#which-media-providers-are-supported) FAQ entry lists the other supported media providers.  If your content complies with the terms of service of those providers, you are recommended to try one of those.
 
-If your only purpose for Google Drive is to evade copyright restrictions on these providers, you are recommended not to use CyTube, or to host your own copy.  I don't want to be involved in your copyright infringement.
+If your only purpose for Google Drive is to evade copyright restrictions on these providers, you are recommended not to use CyTube, or to host your own website instead.  I don't want to be involved in your copyright infringement.
