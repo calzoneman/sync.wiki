@@ -23,6 +23,7 @@ Frequently Asked Questions
   - [Is there a mobile app for iOS/Android?](#is-there-a-mobile-app-available-for-iosandroid)
   - [Can you add support for Kisscartoon/Kissanime?](#can-you-add-support-for-kisscartoonkissanime)
   - [Why do direct links have to be HTTPS?](#why-do-direct-links-have-to-be-https)
+  - [What should I use instead of Google Drive?](#what-should-i-use-instead-of-google-drive)
 
 ### Don't see your question here? ###
 
@@ -34,8 +35,8 @@ please try to come during USA daytime hours.
 
 You can also get support for CyTube via email.  CyTube is developed by
 [calzoneman/cyzon](mailto:cyzon@cytu.be), but
-[nuclearace](mailto:nuclearace@cytu.be) is also an administrator, and can help
-with common problems and questions.
+[xaekai](mailto:xaekai@cytu.be) is also an administrator, and can help
+with common problems and questions.  Please respect their time and only ask once you've made an attempt to resolve the problem yourself.
 
 ## Which media providers are supported? ##
 
@@ -48,13 +49,15 @@ The following services are supported:
   - Streamable.com
   - Livestream.com
   - Twitch (streams, VODs, clips)
-  - UStream
+  - UStream? (don't know if it still works)
   - Smashcast
   - Mixer
 
 ### Self-hosted content
 
-Those with their own server equipment can also host their own content and embed it on CyTube.  Please refer to https://github.com/calzoneman/sync/blob/3.0/docs/custom-media.md.
+Those with their own server equipment can also host their own content and embed it on CyTube.  Please refer to https://github.com/calzoneman/sync/blob/3.0/docs/custom-media.md.  Please note that this requires some web admin savviness, it's not a simple drag and drop solution for files on your computer.
+
+You must host the content on a server you control (and have root access to) if you are asking for support with this feature.  I don't provide support for random 3rd party websites that are not aware their content is being embedded on CyTube.
 
 ## For direct links, why can't I add MKV, AVI, or some other video format? ##
 
@@ -84,19 +87,11 @@ the video, you can right click your name in the userlist and click "Give
 Leader".  While you are leader, you will be able to pause/unpause and seek the
 video.  When you're done, right click your name again and click "Take Leader".
 
-## Why does every video come up as "youtube.com/devicesupport"? ##
-
-You may see this message if you are running an outdated version of CyTube, or
-have not updated your configuration since the YouTube API switch.  YouTube
-deprecated version 2 of their API in April 2015.  CyTube needs to be updated and
-configured to use version 3 of the API.
-
 ## Can you add a new media provider? ##
 
-Probably not.  Most media providers that are requested do not have a
-synchronization API, hence they cannot be synchronized on CyTube.  However, if a
-provider does meet the requirements and has sufficient demand, I will consider
-adding it.
+Adding a new media provider requires the media provider to support an API that allows CyTube to synchronize the video.  Many websites do not support this.
+
+Additionally, I generally don't add support for niche providers that would only benefit a few users, so that I can focus my time on maintaining the common providers.  However, I am willing to review Pull Requests to implement a new provider yourself, if you'd like.
 
 ## How can I set a background image/customize my channel? ##
 
