@@ -161,3 +161,9 @@ Since CyTube's page is loaded over HTTPS, browser security policy prevents loadi
 In January of 2017, the decision was made to migrate CyTube fully to HTTPS pages due to announcements from browser vendors such as Chrome and Firefox that they would begin flagging non-HTTPS websites as "insecure" and display scary warnings to users.  At that time, an analysis of video content played on CyTube showed that less than 1% of all videos played would be impacted by the move to HTTPS-only.
 
 If you are hosting your own content, you can get a free and easy SSL certificate from [LetsEncrypt/Certbot](https://certbot.eff.org/)
+
+## What should I use instead of Google Drive? ##
+
+The [Which media providers are supported?](#which-media-providers-are-supported) FAQ entry lists the other supported media providers.  If your content complies with the terms of service of those providers, you are recommended to try one of those.
+
+If your only purpose for Google Drive is to evade copyright restrictions on these providers, you are recommended not to use CyTube, or to host your own copy.  I don't want to be involved in your copyright infringement.
