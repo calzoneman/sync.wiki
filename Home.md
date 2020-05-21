@@ -33,6 +33,6 @@ CyTube Bots:
 * Complete but outdated and coderotting: https://github.com/nuclearace/CytubeBot
 
 API:
-* No.
+* There is no documented API, however, you can write bots using the same socket.io messages that the official client uses
 
 ***
