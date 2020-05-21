@@ -175,3 +175,13 @@ Try:
 1. Disable all extensions and restart your browser.  See if YouTube videos are now working.
 2. Selectively enable extensions one by one until you discover which one breaks.
 3. Configure the breaking extension to allow YouTube scripts to run on CyTube.
+
+## Can you please add a feature for my (site / channel)? ##
+
+My philosophy for CyTube is to maintain a relatively small and stable core set of features and enable admins to fork the codebase and customize it to their needs.  I consider the current version stable and generally don't prioritize significant feature work.
+
+For channel customizations, I will generally suggest that you try to customize the functionality yourself using channel JS or a bot.
+
+For website customizations, I will generally suggest you fork the repository and add your customizations on top (many other people have done this to customize the site to fit their community's needs).
+
+If you believe your feature request will benefit a large number of users, feel free to still submit a GitHub issue to ask about it, however, please be prepared that the answer might be "no".
