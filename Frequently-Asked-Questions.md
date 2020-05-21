@@ -25,6 +25,7 @@ Frequently Asked Questions
   - [Why do direct links have to be HTTPS?](#why-do-direct-links-have-to-be-https)
   - [What should I use instead of Google Drive?](#what-should-i-use-instead-of-google-drive)
   - [YouTube player shows "An error occurred.  Please try again later."](#youtube-player-shows-an-error-occurred-please-try-again-later)
+  - [Can you please add a feature for my (site / channel)?](#can-you-please-add-a-feature-for-my-site--channel)
 
 ### Don't see your question here? ###
 
