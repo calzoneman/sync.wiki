@@ -164,7 +164,7 @@ The [Which media providers are supported?](#which-media-providers-are-supported)
 
 If your only purpose for Google Drive is to evade copyright restrictions on these providers, you are recommended not to use CyTube, or to host your own website instead.  I don't want to be involved in your copyright infringement.
 
-### YouTube player shows "An error occurred. Please try again later."
+## YouTube player shows "An error occurred. Please try again later."
 
 This error message is internal to the YouTube player and typically means one or more of YouTube's resources failed to load.  This can sometimes be caused by privacy-oriented browser extensions (ad blockers, script blockers, PrivacyBadger, etc.) which prevent YouTube's scripts from loading on CyTube.
 
