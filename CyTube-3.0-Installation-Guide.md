@@ -146,7 +146,7 @@ Next, edit `config.yaml` with your favorite text editor.  The template is well-c
 
 # Running
 
-Congratulations, your CyTube server is now configured!  You can launch it with `node index.js`.  On the first run, your server will initialize the database, log files, and channel data folders.  You should be able to connect to your server on the port specified.
+Congratulations, your CyTube server is now configured!  You can launch it with `node index.js`.  Note that the server runs in the foreground; you will probably see a few initialization messages and then the process will keep running (waiting for users to connect).  On the first run, your server will initialize the database, log files, and channel data folders.  You should be able to connect to your server on the port specified.
 
 Once you have registered your first account, you can use the following commands to assign yourself site admin rights:
 
