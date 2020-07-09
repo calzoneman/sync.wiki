@@ -26,6 +26,7 @@ Frequently Asked Questions
   - [What should I use instead of Google Drive?](#what-should-i-use-instead-of-google-drive)
   - [YouTube player shows "An error occurred.  Please try again later."](#youtube-player-shows-an-error-occurred-please-try-again-later)
   - [Can you please add a feature for my (site / channel)?](#can-you-please-add-a-feature-for-my-site--channel)
+  - [Why am I getting an error message "Access to the link was denied" even though it plays correctly for me?](#why-am-i-getting-an-error-message-access-to-the-link-was-denied-even-though-it-plays-correctly-for-me)
 
 ### Don't see your question here? ###
 
