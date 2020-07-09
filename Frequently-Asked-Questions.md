@@ -186,3 +186,9 @@ For channel customizations, I will generally suggest that you try to customize t
 For website customizations, I will generally suggest you fork the repository and add your customizations on top (many other people have done this to customize the site to fit their community's needs).
 
 If you believe your feature request will benefit a large number of users, feel free to still submit a GitHub issue to ask about it, however, please be prepared that the answer might be "no".
+
+## Why am I getting an error message "Access to the link was denied" even though it plays correctly for me?
+
+Websites often generate unique viewing links based on your IP address, login session, or other information, and verify that information again when you attempt to download the video, in order to prevent you from distributing the video to other people.  Since CyTube, and other users in the channel, will not match these parameters, the website hosting the video will deny access.
+
+As a reminder, technical support is provided **only** if you are personally hosting the video file on a server that you control.  Support will not be provided for files hosted on random 3rd-party websites who have no idea or consent for their content to be shared to CyTube.
