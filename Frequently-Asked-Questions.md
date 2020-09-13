@@ -9,8 +9,6 @@ Frequently Asked Questions
   - [Why can't I add a direct link from
     Putlocker?](#why-cant-i-add-a-direct-link-from-putlocker)
   - [How do I pause or seek the video?](#how-do-i-pause-or-seek-the-video)
-  - [Why does every video come up as
-    "youtube.com/devicesupport"?](#why-does-every-video-come-up-as-youtubecomdevicesupport)
   - [Can you add a new media provider?](#can-you-add-a-new-media-provider)
   - [How can I set a background image/customize my
     channel?](#how-can-i-set-a-background-imagecustomize-my-channel)
