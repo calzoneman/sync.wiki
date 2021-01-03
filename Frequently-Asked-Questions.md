@@ -25,6 +25,7 @@ Frequently Asked Questions
   - [YouTube player shows "An error occurred.  Please try again later."](#youtube-player-shows-an-error-occurred-please-try-again-later)
   - [Can you please add a feature for my (site / channel)?](#can-you-please-add-a-feature-for-my-site--channel)
   - [Why am I getting an error message "Access to the link was denied" even though it plays correctly for me?](#why-am-i-getting-an-error-message-access-to-the-link-was-denied-even-though-it-plays-correctly-for-me)
+  - [Why don't age-restricted YouTube videos work?](#why-dont-age-restricted-youtube-videos-work)
 
 ### Don't see your question here? ###
 
@@ -191,3 +192,7 @@ If you believe your feature request will benefit a large number of users, feel f
 Websites often generate unique viewing links based on your IP address, login session, or other information, and verify that information again when you attempt to download the video, in order to prevent you from distributing the video to other people.  Since CyTube, and other users in the channel, will not match these parameters, the website hosting the video will deny access.
 
 As a reminder, technical support is provided **only** if you are personally hosting the video file on a server that you control.  Support will not be provided for files hosted on random 3rd-party websites who have no idea or consent for their content to be shared to CyTube.
+
+## Why don't age-restricted YouTube videos work?
+
+Google has made it so that age-restricted videos on YouTube cannot be viewed when embedded on third party sites. This means that they will not work on sites such as CyTube.
