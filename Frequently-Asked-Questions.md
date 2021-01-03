@@ -195,4 +195,10 @@ As a reminder, technical support is provided **only** if you are personally host
 
 ## Why don't age-restricted YouTube videos work?
 
-Google has made it so that age-restricted videos on YouTube cannot be viewed when embedded on third party sites. This means that they will not work on sites such as CyTube.
+As of late 2020, Google removed the ability to embed age-restricted YouTube videos on third party sites, such as CyTube.
+
+Refer to https://support.google.com/youtube/answer/2802167?hl=en for details; in particular, this paragraph (emphasis added):
+
+>What happens if content is age-restricted?
+
+>Age-restricted videos are not viewable to users who are under 18 years of age or logged out. **Additionally, age-restricted videos cannot be watched on most third-party websites.** Viewers who click on an age-restricted video on another website, such as an embedded player, will be redirected to YouTube, where they will only be able to view the content when signed-in and over 18. This will help ensure that no matter where content is discovered, if a video is hosted by YouTube it will only be viewable by the appropriate audience. 
