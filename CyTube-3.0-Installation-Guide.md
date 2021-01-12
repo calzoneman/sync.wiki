@@ -7,6 +7,8 @@ This guide will walk you through installing and configuring CyTube on a Linux se
   4. [Configuration](#wiki-configuration)
   5. [Running](#wiki-running)
   6. [Maintenance](#wiki-maintenance)
+  7. [Appendix A: Example config using nginx with SSL](#appendix-a-example-config-using-nginx-with-ssl)
+  7. [Appendix B: Example config using Caddy as a reverse proxy](#appendix-b-example-config-using-caddy-as-a-reverse-proxy)
 
 # Disclaimer
 
