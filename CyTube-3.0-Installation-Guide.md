@@ -339,6 +339,8 @@ sub.domain.com {
 }
 ```
 
+And then finally in your `config.yaml` you will want to have:
+
 ```
 # config.yaml
 listen:
