@@ -310,3 +310,56 @@ https:
   cafile: ''
   ciphers: 'HIGH:!DSS:!aNULL@STRENGTH'
 ```
+
+# Appendix B: Example config using Caddy as a reverse proxy
+
+This example configuration shows how to set up Caddy as a reverse proxy for CyTube's webserver and enable SSL. Note that the reverse proxy only proxies HTTP requests; websockets are passed through and connect directly through the https port configured in CyTube's config.yaml.
+
+In this example we are binding CyTube's HTTP server to `1234`, and CyTube's HTTPS websocket server to `8443`.
+
+This requires some setup, you will need to create a new group for the Caddy credentials, and give Cytube access to that group. You then need to change read/write permissions and group permissions on both the SSL credentials, and all higher folders in the file tree (up to `/home`). If you do not do this step, you get the error that it cannot load `https://sub.domain.com:8443/socket.io/socket.io.js`, visiting that page in Firefox will give you a `SSL_ERROR_RX_RECORD_TOO_LONG` error, and trying to `curl` it will give you a TLSv1.3 version error.
+
+The result should look like this (where `sitecerts` is our newly made group):
+
+```
+root@host:/home/caddy$ ls -lh /home/caddy/.local/share/caddy/certificates/acme-v02.api.letsencrypt.org-directory/sub.domain.com/
+-rw-r----- 1 caddy sitecerts 3141 Jan  8 23:54 sub.domain.com.crt
+-rw------- 1 caddy caddy      149 Jan  8 23:54 sub.domain.com.json
+-rw-r----- 1 caddy sitecerts  227 Jan  8 23:54 sub.domain.com.key
+```
+
+The location of Caddy's certificate files is `/home/caddy/.local/share/caddy/certificates/acme-v02.api.letsencrypt.org-directory/sub.domain.com/`. Usually you will have to change group and group read permissions up to (but not including) `/home/`.
+
+Caddy's config is rather simple, and it's sufficient only to add in a single block in `/etc/caddy/Caddyfile`.
+
+```
+# /etc/caddy/Caddyfile
+sub.domain.com {
+        reverse_proxy localhost:1234
+}
+```
+
+```
+# config.yaml
+listen:
+  - ip: ''
+    port: 8080
+    http: true
+  - ip: ''
+    port: 8443
+    https: true
+    io: true
+
+http:
+  root-domain: 'sub.domain.com'
+
+https:
+  enabled: true
+  default-port: 8443
+  domain: 'https://sub.example.com'
+  keyfile: '/path/to/your/certificate/file/sub.domain.com.pem'
+  passphrase: ''
+  certfile: '/path/to/your/certificate/file/sub.domain.com.pem'
+  cafile: ''
+  ciphers: 'HIGH:!DSS:!aNULL@STRENGTH'
+```
