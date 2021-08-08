@@ -159,6 +159,12 @@ In January of 2017, the decision was made to migrate CyTube fully to HTTPS pages
 
 If you are hosting your own content, you can get a free and easy SSL certificate from [LetsEncrypt/Certbot](https://certbot.eff.org/)
 
+## Why don't you support Google Drive anymore?
+
+Google Drive support was added back at a time when CyTube had limited options for playing back videos, and did not have support for self-hosting videos on users' own servers.  Due to the way this integration works, Google Drive playback on CyTube is often unstable for users for mysterious reasons that cannot be troubleshooted easily and which may require ugly fixes such as requiring users to enable third-party cookies, disable privacy-enhancing functionality in their browsers, and remain logged in to Google accounts in order to view the content.
+
+Now that CyTube has better options for users wishing to host their own content, it is no longer worth it to keep investing in Drive.
+
 ## What should I use instead of Google Drive? ##
 
 The [Which media providers are supported?](#which-media-providers-are-supported) FAQ entry lists the other supported media providers.  If your content complies with the terms of service of those providers, you are recommended to try one of those.
