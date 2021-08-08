@@ -21,6 +21,7 @@ Frequently Asked Questions
   - [Is there a mobile app for iOS/Android?](#is-there-a-mobile-app-available-for-iosandroid)
   - [Can you add support for Kisscartoon/Kissanime?](#can-you-add-support-for-kisscartoonkissanime)
   - [Why do direct links have to be HTTPS?](#why-do-direct-links-have-to-be-https)
+  - [Why don't you support Google Drive anymore?](#why-dont-you-support-google-drive-anymore)
   - [What should I use instead of Google Drive?](#what-should-i-use-instead-of-google-drive)
   - [YouTube player shows "An error occurred.  Please try again later."](#youtube-player-shows-an-error-occurred-please-try-again-later)
   - [Can you please add a feature for my (site / channel)?](#can-you-please-add-a-feature-for-my-site--channel)
