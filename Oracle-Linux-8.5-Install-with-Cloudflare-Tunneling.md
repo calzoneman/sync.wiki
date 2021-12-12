@@ -88,15 +88,7 @@ vi config.yaml
 ```
 In the config do the following
 - Under `mysql`, set `password` to the one you setup earlier for the cytube3 user.
-- Add another Socket.IO server above the first one:
-Change
-```
-# Default Socket.IO server - default interface, port 1337
-  - ip: ''
-    port: 1337
-    io: true
-```
-To
+- Configure Socket.IO to connect with the correct port
 ```
 # Default Socket.IO server - default interface, port 1337
   - ip: ''
@@ -115,6 +107,8 @@ cors:
     # https.domain are included implicitly).
     allowed-origins: ["https://cytube.example.com"]
 ```
+- Set the YouTube API Key
+
 Save the file and exit the editor.
 
 Start the server.
