@@ -100,11 +100,9 @@ To
 ```
 # Default Socket.IO server - default interface, port 1337
   - ip: ''
-    port: 443
-    io: true
-  - ip: ''
     port: 1337
     io: true
+    url: https://cytube-io.example.com:443
 ```
 - Under `http`, change the `root-domain`, if you're using `cytube.example.com` then use `example.com` for the root domain.
 - Under `http`, change the `cookie-secret`.
