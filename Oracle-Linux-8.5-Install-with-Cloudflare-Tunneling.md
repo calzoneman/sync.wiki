@@ -4,9 +4,9 @@ If you haven't already, create a Cloudflare account and add a domain to it. In t
 
 Install required packages and enable the MySQL server:
 ```
-dnf install git openssl-devel gcc-c++ make mysql-server mysql mysql-devel mysql-libs python3
+dnf install -y git openssl-devel gcc-c++ make mysql-server mysql mysql-devel mysql-libs python3
 systemctl enable --now mysqld
-dnf module install nodejs:16
+dnf module install -y nodejs:16
 ```
 
 Run MySQL installation. You can answer "yes" (Y) to most questions here.
@@ -88,10 +88,11 @@ vi config.yaml
 ```
 In the config do the following
 - Under `mysql`, set `password` to the one you setup earlier for the cytube3 user.
-- Configure Socket.IO to connect with the correct port
+- Configure Socket.IO to connect with the correct port, and enable https to prevent any issues
 ```
 # Default Socket.IO server - default interface, port 1337
   - ip: ''
+    https: true
     port: 1337
     io: true
     url: https://cytube-io.example.com:443
@@ -116,4 +117,34 @@ Start the server.
 node index.js
 ```
 
-Browse to `https://cytube.example.com` to test the server.
+Browse to `https://cytube.example.com` (your domain) to test the server.
+
+Once you've finished testing, press `CTRL+C` to stop the server.
+
+## Creating a service
+
+Type `exit` to get back to root.
+
+Create a service with `vi /etc/systemd/system/cytube.service` and enter the following:
+```
+[Unit]
+Description=Cytube
+After=cloudflared.service
+
+[Service]
+ExecStart=/usr/bin/node /home/cytube/sync/index.js
+Restart=always
+User=cytube
+Group=cytube
+Environment=PATH=/usr/bin:/usr/local/bin
+Environment=NODE_ENV=production
+WorkingDirectory=/home/cytube/sync
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Enable and start the service.
+```
+systemctl enable --now cytube.service
+```
