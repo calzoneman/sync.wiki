@@ -2,6 +2,7 @@ The first part of this install assumes you are running as root on a fresh instal
 
 If you haven't already, create a Cloudflare account and add a domain to it. In these instructions, that domain will be referred to as `example.com`. I also recommend enabling "Always Use HTTPS" for that domain in the Cloudflare dashboard.
 
+## Install Packages
 Install required packages and enable the MySQL server:
 ```
 dnf install -y git openssl-devel gcc-c++ make mysql-server mysql mysql-devel mysql-libs python3
@@ -9,6 +10,7 @@ systemctl enable --now mysqld
 dnf module install -y nodejs:16
 ```
 
+## Database Setup
 Run MySQL installation. You can answer "yes" (Y) to most questions here.
 ```
 mysql_secure_installation
@@ -29,6 +31,7 @@ FLUSH PRIVILEGES;
 QUIT;
 ```
 
+## Setup Cloudflare Tunneling
 Install the latest `cloudflared` binary
 ```
 rpm -ivh https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-x86_64.rpm
@@ -65,6 +68,7 @@ cloudflared service install
 systemctl enable --now cloudflared
 ```
 
+## Setup Cytube
 Create the CyTube user.
 ```
 useradd cytube
@@ -122,7 +126,6 @@ Browse to `https://cytube.example.com` (your domain) to test the server.
 Once you've finished testing, press `CTRL+C` to stop the server.
 
 ## Creating a service
-
 Type `exit` to get back to root.
 
 Create a service with `vi /etc/systemd/system/cytube.service` and enter the following:
