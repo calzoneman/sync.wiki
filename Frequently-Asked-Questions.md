@@ -133,10 +133,12 @@ allow websocket connections without completely disabling the software.
 
 ## How do I enable subtitles on Google Drive videos? ##
 
-As of July 28th, 2015, it is now possible to use Google Drive subtitles on
+According to recent user reports, this doesn't work anymore.  Since I [don't support Google Drive anymore](#why-dont-you-support-google-drive-anymore), I have no plans to fix this.
+
+~~As of July 28th, 2015, it is now possible to use Google Drive subtitles on
 CyTube.  Please see
 [here](https://github.com/calzoneman/sync/blob/3.0/docs/google-drive-subtitles.md)
-for instructions on adding subtitles to your Google Drive videos.
+for instructions on adding subtitles to your Google Drive videos.~~
 
 ## Is there a mobile app available for iOS/Android? ##
 
