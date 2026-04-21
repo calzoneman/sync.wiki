@@ -146,6 +146,12 @@ Next, edit `config.yaml` with your favorite text editor.  The template is well-c
   * As a convention, keys called `host` specify an IP address to bind to (if your server has multiple IP addresses), and keys called `domain` specify the domain name (e.g. `mysite.com`).
   * Binding a port number below 1000 requires running the server as root.  This is one of the reasons I use nginx as a reverse proxy.
 
+If you want to enable email password resets and other advanced features, you can find example configs in `conf/example`. Copy them to the `conf` directory, and edit it like you did `config.yaml` above:
+
+```sh
+cp conf/example/email.toml conf/email.toml
+```
+
 # Running
 
 Congratulations, your CyTube server is now configured!  You can launch it with `node index.js`.  Note that the server runs in the foreground; you will probably see a few initialization messages and then the process will keep running (waiting for users to connect).  On the first run, your server will initialize the database, log files, and channel data folders.  You should be able to connect to your server on the port specified.
