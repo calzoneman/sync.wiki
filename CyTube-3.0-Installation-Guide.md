@@ -7,7 +7,7 @@ This guide will walk you through installing and configuring CyTube on a Linux se
   4. [Configuration](#wiki-configuration)
   5. [Running](#wiki-running)
   6. [Maintenance](#wiki-maintenance)
-  7. [Appendix A: Example config using nginx with SSL](#appendix-a-example-config-using-nginx-with-ssl)
+  7. [Appendix A: Example config using NGINX with TLS](#appendix-a-example-config-using-nginx-with-tls)
   7. [Appendix B: Example config using Caddy as a reverse proxy](#appendix-b-example-config-using-caddy-as-a-reverse-proxy)
 
 # Disclaimer
@@ -265,9 +265,9 @@ You should take frequent backups in case something happens to your server.  The 
 mysqldump --quick --skip-lock-tables -u cytube -psupersecretpassword cytube > my_database_backup.sql
 tar cjf my_channels_backup.tar.bz2 chandump
 ```
-# Appendix A: Example config using nginx with SSL
+# Appendix A: Example config using NGINX with TLS
 
-This example configuration shows how to set up nginx as a reverse proxy for CyTube's webserver and enable SSL.  Note that the reverse proxy only proxies HTTP requests; websockets connect directly through the https port configured in CyTube's config.yaml.
+This example configuration shows how to set up NGINX as a reverse proxy for CyTube's webserver and enable TLS.  Note that the reverse proxy only proxies HTTP requests; websockets connect directly through the HTTPS port configured in CyTube's `config.yaml` (port 8443 in this example).
 
 ```
 # /etc/nginx/sites-available/cytube
@@ -279,7 +279,7 @@ server {
         ssl_certificate /etc/letsencrypt/live/sub.example.com/fullchain.pem;
         ssl_certificate_key /etc/letsencrypt/live/sub.example.com/privkey.pem;
 
-        location ~ .* {
+        location / {
                 proxy_pass http://127.0.0.1:8080;
                 proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
                 proxy_set_header X-Forwarded-Proto $scheme;
@@ -315,11 +315,11 @@ https:
 
 # Appendix B: Example config using Caddy as a reverse proxy
 
-This example configuration shows how to set up Caddy as a reverse proxy for CyTube's webserver and enable SSL. Note that the reverse proxy only proxies HTTP requests; websockets are passed through and connect directly through the https port configured in CyTube's config.yaml.
+This example configuration shows how to set up Caddy as a reverse proxy for CyTube's webserver and enable TLS. Note that the reverse proxy only proxies HTTP requests; websockets are passed through and connect directly through the https port configured in CyTube's config.yaml.
 
 In this example we are binding CyTube's HTTP server to `1234`, and CyTube's HTTPS websocket server to `8443`.
 
-This requires some setup, you will need to create a new group for the Caddy credentials, and give Cytube access to that group. You then need to change read/write permissions and group permissions on both the SSL credentials, and all higher folders in the file tree (up to `/home`). If you do not do this step, you get the error that it cannot load `https://sub.domain.com:8443/socket.io/socket.io.js`, visiting that page in Firefox will give you a `SSL_ERROR_RX_RECORD_TOO_LONG` error, and trying to `curl` it will give you a TLSv1.3 version error.
+This requires some setup, you will need to create a new group for the Caddy credentials, and give Cytube access to that group. You then need to change read/write permissions and group permissions on both the TLS credentials, and all higher folders in the file tree (up to `/home`). If you do not do this step, you get the error that it cannot load `https://sub.domain.com:8443/socket.io/socket.io.js`, visiting that page in Firefox will give you a `SSL_ERROR_RX_RECORD_TOO_LONG` error, and trying to `curl` it will give you a TLSv1.3 version error.
 
 The result should look like this (where `sitecerts` is our newly made group):
 
